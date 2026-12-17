@@ -32,21 +32,64 @@ class Player:
 
 
 class SoLongSuckerEnv(gym.Env):
-    def __init__(self):
+    """
+    Turn-based multi-agent reinforcement learning environment
+    for the simplified So Long Sucker game.
+
+    The environment manages four players, their chip inventories,
+    shared piles, turn assignments, captures, and eliminations.
+
+    Only one player selects an action at each environment step.
+
+    Observation Space:
+        A fixed-length NumPy array representing the shared
+        game state.
+
+    Action Space:
+        Discrete actions representing pile selection,
+        chip selection, next-player selection, or chip
+        elimination, depending on the current game phase.
+
+    Rewards:
+        A dictionary mapping each player's identifier to
+        their reward for the current transition.
+
+    Termination:
+        Occurs when only one player remains in the game.
+
+    Truncation:
+        Occurs when the configured maximum number of
+        environment steps has been reached.
+
+    Note:
+        This environment uses a custom multi-agent reward
+        interface rather than Gymnasium's standard scalar
+        reward interface.
+    """
+
+    
+    def __init__(self, max_steps=None, expanded_observation=False):
         super().__init__()
+
+        if max_steps is not None and max_steps <= 0:
+            raise ValueError("max_steps must be positive.")
+
+        self.max_steps = max_steps
+        self.done = False
+        self.truncated = False
 
         self.PLAYER_LETTERS = ["A", "B", "C", "D"]
         self.NUM_PLAYERS = 4
         self.MAX_CHIPS = 5
         self.NUM_PILES = 6
 
-        self.done = False
-
         self.action_space = gym.spaces.Discrete(self.NUM_PLAYERS + self.NUM_PILES)
 
-        MAX_PILE_SIZE = self.MAX_CHIPS * self.NUM_PLAYERS
-        OBSERVATION_SPACE = (
-            self.NUM_PILES * self.NUM_PLAYERS * MAX_PILE_SIZE
+        self.expanded_observation = expanded_observation
+        self.max_pile_size = self.MAX_CHIPS * self.NUM_PLAYERS
+
+        self.observation_size = (
+            self.NUM_PILES * self.NUM_PLAYERS * self.max_pile_size
             + self.NUM_PLAYERS * self.NUM_PLAYERS
             + self.NUM_PLAYERS
             + self.NUM_PLAYERS
@@ -54,7 +97,18 @@ class SoLongSuckerEnv(gym.Env):
             + 1
         )
 
-        self.observation_space = gym.spaces.Box(low=0, high=np.iinfo(np.int32).max, shape=(OBSERVATION_SPACE,), dtype=np.int32)
+        if self.expanded_observation:
+            self.observation_size += (
+                self.NUM_PILES
+                + self.NUM_PLAYERS * 3
+            )
+
+        self.observation_space = gym.spaces.Box(
+            low=0,
+            high=np.iinfo(np.int32).max,
+            shape=(self.observation_size,),
+            dtype=np.int32
+        )
 
 
     def reset(self, seed=None, options=None):
@@ -68,6 +122,7 @@ class SoLongSuckerEnv(gym.Env):
         self.turn_history = [self._current_player()]
         self.eligible_next_players = []
         self.done = False
+        self.truncated = False
         self.elapsed_steps = 0
 
         self.total_actions = 0
@@ -84,125 +139,127 @@ class SoLongSuckerEnv(gym.Env):
 
 
     def step(self, action):
-        if self.done:
-            observation = self._get_obs()
-            info = self._get_info()
-            return observation, 0, self.done, False, info
+        step_rewards = {player.letter: 0.0 for player in self.players}
+
+        if self.done or self.truncated:
+            return self._get_obs(), step_rewards, self.done, self.truncated, self._get_info()
+
+        if isinstance(action, (bool, np.bool_)) or not isinstance(action, (int, np.integer)):
+            raise TypeError("Action must be an integer.")
+
+        action = int(action)
 
         acting_player = self._current_player()
         acting_phase = self.current_state.name
-        action_mask = self.get_action_mask()
-        is_legal_action = action_mask[action] if 0 <= action < len(action_mask) else False
+        
+        action_mask = self.get_action_mask()        
+        is_legal_action = 0 <= action < self.action_space.n and bool(action_mask[action])
 
-        step_rewards = {player.letter: 0.0 for player in self.players}
         self.total_actions += 1
+        self.elapsed_steps += 1
+
         if not is_legal_action:
             self.illegal_actions += 1
             self.player_illegal_actions[acting_player.letter] += 1
             self.phase_illegal_actions[acting_phase] += 1
 
-        self.elapsed_steps += 1
-
-        if self.current_state == GameState.CHOOSE_PILE:
-            if 0 <= action < self.NUM_PILES:
-                self.last_played_pile = action
-
-                if self._current_player().has_only_one_chip_type():
-                    if self._play_chip(self.last_played_pile, self._current_player().get_only_chip_type()):
-                        reward = self.scale_reward_by_steps(5.0, self.MAX_CHIPS, self.elapsed_steps)
-                        acting_player.reward += reward
-                    else:
-                        acting_player.reward -= 5.0
-                else:
-                    self.current_state = GameState.CHOOSE_CHIP
-            else:
-                acting_player.reward -= 5.0
-        elif self.current_state == GameState.CHOOSE_CHIP:
-            if self.NUM_PILES <= action < self.NUM_PILES + self.NUM_PLAYERS:
-                chip_letter = self.PLAYER_LETTERS[action - self.NUM_PILES]
-
-                if self._play_chip(self.last_played_pile, chip_letter):
-                    reward = self.scale_reward_by_steps(5.0, self.MAX_CHIPS, self.elapsed_steps)
-                    acting_player.reward += reward
-                else:
-                    acting_player.reward -= 5.0
-            else:
-                acting_player.reward -= 5.0
-        elif self.current_state == GameState.CHOOSE_NEXT_PLAYER:
-            if self.NUM_PILES <= action < self.NUM_PILES + self.NUM_PLAYERS:
-                next_player_letter = self.PLAYER_LETTERS[action - self.NUM_PILES]
-
-                if self._choose_next_player(next_player_letter):
-                    reward = self.scale_reward_by_steps(5.0, self.MAX_CHIPS, self.elapsed_steps)
-                    acting_player.reward += reward
-                    self.current_state = GameState.CHOOSE_PILE
-                else:
-                    acting_player.reward -= 5.0
-            else:
-                acting_player.reward -= 5.0
-        elif self.current_state == GameState.ELIMINATE_CHIP:
-            if self.NUM_PILES <= action < self.NUM_PILES + self.NUM_PLAYERS:
-                chip_to_eliminate = self.PLAYER_LETTERS[action - self.NUM_PILES]
-
-                if self._eliminate_chip(chip_to_eliminate):
-                    reward = self.scale_reward_by_steps(5.0, self.MAX_CHIPS, self.elapsed_steps)
-                    acting_player.reward += reward
-                    self.current_state = GameState.CHOOSE_PILE
-                else:
-                    acting_player.reward -= 5.0
-            else:
-                acting_player.reward -= 5.0
+            step_rewards[acting_player.letter] -= 5.0
         else:
-            raise ValueError(f"The game state {self.current_state} is not valid.")
-
-        for player in self.players:
-            step_rewards[player.letter] = player.reward
-            player.reward = 0.0
+            reward = self._execute_action(action)
+            step_rewards[acting_player.letter] += reward
 
         if self._is_game_over():
             self.done = True
-            winner = next(player for player in self.players if not player.eliminated)
 
-            if winner:
-                self.winner = winner
+            winner = next((player for player in self.players if not player.eliminated), None)
+            if winner is not None:
+                self.winner = winner.letter
                 step_rewards[winner.letter] += 15.0
 
+        self.truncated = not self.done and self.max_steps is not None and self.elapsed_steps >= self.max_steps
+        
         self.eliminated_players = sum(player.eliminated for player in self.players)
 
-        info = {
+        info = self._get_info()
+        info.update({
             "acting_player": acting_player.letter,
-            "action": int(action) if isinstance(action, (int, np.integer)) else action,
+            "acting_phase": acting_phase,
+            "action": action,
             "is_legal": is_legal_action,
-            "illegal_actions": self.illegal_actions,
-            "winner": self.winner
-        }
+            "terminated": self.done,
+            "truncated": self.truncated
+        })
 
-        observation = self._get_obs()
-
-        return observation, step_rewards, self.done, False, info
+        return self._get_obs(), step_rewards, self.done, self.truncated, info
 
 
+    def _execute_action(self, action):
+        reward = self.scale_reward_by_steps(5.0, self.MAX_CHIPS, self.elapsed_steps)
+
+        if self.current_state == GameState.CHOOSE_PILE:
+            self.last_played_pile = action
+
+            player = self._current_player()
+
+            if player.has_only_one_chip_type():
+                success = self._play_chip(self.last_played_pile, player.get_only_chip_type())
+            else:
+                self.current_state = GameState.CHOOSE_CHIP
+                return 0.0
+        elif self.current_state == GameState.CHOOSE_CHIP:
+            chip_letter = self.PLAYER_LETTERS[action - self.NUM_PILES]
+            success = self._play_chip(self.last_played_pile, chip_letter)
+        elif self.current_state == GameState.CHOOSE_NEXT_PLAYER:
+            next_player_letter = self.PLAYER_LETTERS[action - self.NUM_PILES]
+            success = self._choose_next_player(next_player_letter)
+            if success:
+                self.current_state = GameState.CHOOSE_PILE
+        elif self.current_state == GameState.ELIMINATE_CHIP:
+            chip_letter = self.PLAYER_LETTERS[action - self.NUM_PILES]
+            success = self._eliminate_chip(chip_letter)
+        else:
+            raise ValueError(f"The game state {self.current_state} is not valid.")
+
+        if not success:
+            raise RuntimeError("An action marked as legal failed during execution.")
+
+        return reward
+
+    def get_phase_mask(self):
+        mask = np.zeros(self.action_space.n, dtype=bool)
+
+        if self.done:
+            return mask
+
+        if self.current_state == GameState.CHOOSE_PILE:
+            mask[:self.NUM_PILES] = True
+        else:
+            mask[self.NUM_PILES:] = True
+
+        return mask
+        
+    
     def get_action_mask(self):
-        mask = np.zeros(self.action_space.n, dtype=np.int32)
+        mask = np.zeros(self.action_space.n, dtype=bool)
 
         if self.done:
             return mask
 
         if self.current_state == GameState.CHOOSE_PILE:
             if self._current_player().count_total_chips() > 0:
-                mask[:self.NUM_PILES] = 1
+                mask[:self.NUM_PILES] = True
         elif self.current_state == GameState.CHOOSE_CHIP:
             for i, letter in enumerate(self.PLAYER_LETTERS):
                 if self._current_player().chips[letter] > 0:
-                    mask[self.NUM_PILES + i] = 1
+                    mask[self.NUM_PILES + i] = True
         elif self.current_state == GameState.CHOOSE_NEXT_PLAYER:
             for player in self.eligible_next_players:
-                mask[self.NUM_PILES + self.PLAYER_LETTERS.index(player.letter)] = 1
+                mask[self.NUM_PILES + self.PLAYER_LETTERS.index(player.letter)] = True
         elif self.current_state == GameState.ELIMINATE_CHIP:
             captured_pile = self.piles[self.last_played_pile]
             for i, letter in enumerate(self.PLAYER_LETTERS):
                 if letter in captured_pile:
-                    mask[self.NUM_PILES + i] = 1
+                    mask[self.NUM_PILES + i] = True
         else:
             raise ValueError(f"The game state {self.current_state} is not valid.")
 
@@ -217,48 +274,96 @@ class SoLongSuckerEnv(gym.Env):
 
 
     def _get_info(self):
-        return {}
+        return {
+            "current_player": self._current_player().letter,
+            "current_phase": self.current_state.name,
+            "action_mask": self.get_action_mask(),
+            "phase_mask": self.get_phase_mask(),
+            "elapsed_steps": self.elapsed_steps,
+            "total_actions": self.total_actions,
+            "illegal_actions": self.illegal_actions,
+            "eliminated_players": self.eliminated_players,
+            "winner": self.winner
+        }
 
 
     def _get_obs(self):
-        max_pile_size = self.NUM_PLAYERS * self.MAX_CHIPS
-        observation_size = (
-            self.NUM_PILES * self.NUM_PLAYERS * max_pile_size
-            + self.NUM_PLAYERS * self.NUM_PLAYERS
-            + self.NUM_PLAYERS
-            + self.NUM_PLAYERS
-            + len(GameState)
-            + 1
-        )
+        observation = np.zeros(self.observation_size, dtype=np.int32)
 
-        observation = np.zeros(observation_size, dtype=np.int32)
+        offset = 0
 
         for i, pile in enumerate(self.piles):
             for j, chip in enumerate(pile):
-                if j < max_pile_size:
-                    observation[i * self.NUM_PLAYERS * max_pile_size + self.PLAYER_LETTERS.index(chip) * max_pile_size + j] = 1
+                chip_index = self.PLAYER_LETTERS.index(chip)
 
-        offset = self.NUM_PILES * self.NUM_PLAYERS * max_pile_size
+                index = (
+                    i * self.NUM_PLAYERS * self.max_pile_size
+                    + chip_index * self.max_pile_size
+                    + j
+                )
+
+                observation[index] = 1
+
+        offset = self.NUM_PILES * self.NUM_PLAYERS * self.max_pile_size
+
         for i, player in enumerate(self.players):
             for j, letter in enumerate(self.PLAYER_LETTERS):
                 observation[offset + i * self.NUM_PLAYERS + j] = player.chips[letter]
 
         offset += self.NUM_PLAYERS * self.NUM_PLAYERS
+
         for i, player in enumerate(self.players):
             observation[offset + i] = player.dead_chips
 
         offset += self.NUM_PLAYERS
+
         observation[offset + self.current_player_index] = 1
 
         offset += self.NUM_PLAYERS
-        state_index = list(GameState).index(self.current_state)
-        observation[offset + state_index] = 1
+
+        observation[offset + self.current_state.value] = 1
 
         offset += len(GameState)
+
         observation[offset] = self.elapsed_steps
+
+        offset += 1
+
+        if self.expanded_observation:
+            self._encode_additional_features(observation, offset)
 
         return observation
 
+    def _encode_additional_features(self, observation, offset):
+        if self.last_played_pile is not None:
+            observation[offset + self.last_played_pile] = 1
+
+        offset += self.NUM_PILES
+
+        for i, player in enumerate(self.players):
+            observation[offset + i] = int(player.eliminated)
+
+        offset += self.NUM_PLAYERS
+
+        if self.current_state == GameState.CHOOSE_NEXT_PLAYER:
+            for player in self.eligible_next_players:
+                index = self.PLAYER_LETTERS.index(player.letter)
+                observation[offset + index] = 1
+
+        offset += self.NUM_PLAYERS
+
+        seen = set()
+        rank = 1
+
+        for player in reversed(self.turn_history):
+            if player.eliminated and player.letter in seen:
+                continue
+
+            index = self.PLAYER_LETTERS.index(player.letter)
+
+            observation[offset + index] = rank
+            seen.add(player.letter)
+            rank += 1
 
     def _current_player(self):
         return self.players[self.current_player_index]
@@ -293,7 +398,7 @@ class SoLongSuckerEnv(gym.Env):
                     self.done = True
                     return True
 
-                self.current_player_index = active_players[0]
+                self.current_player_index = int(self.np_random.choice(active_players))
 
         return False
 
@@ -343,6 +448,7 @@ class SoLongSuckerEnv(gym.Env):
 
                 if benefitting_player is not None and not benefitting_player.eliminated:
                     self.current_player_index = self.players.index(benefitting_player)
+                    self.turn_history.append(benefitting_player)
                     self.current_state = GameState.ELIMINATE_CHIP
                 else:
                     for chip in self.piles[self.last_played_pile]:

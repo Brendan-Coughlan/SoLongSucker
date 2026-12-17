@@ -113,7 +113,7 @@ class ChipGameEnv(gym.Env):
         step_rewards = {player.letter: 0.0 for player in self.players}
         if self.done:
             observation = self._get_obs()
-            return observation, 0, self.done, False, {}
+            return observation, step_rewards, self.done, False, {}
 
         acting_player = self._current_player()
         action_phase = self.state.name
