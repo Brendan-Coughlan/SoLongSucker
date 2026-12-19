@@ -1,8 +1,13 @@
 import numpy as np
 import pytest
+import tensorflow as tf
 
 from agents.random_agent import RandomAgent
 from agents.value_based_agent import ValueBasedAgent
+from agents.dqn_agent import DQNAgent
+from agents.ddqn_agent import DDQNAgent
+from agents.dueling_dqn_agent import DuelingDQNAgent
+from training.replay_buffer import ReplayBuffer
 
 
 class DummyValueAgent(ValueBasedAgent):
@@ -138,3 +143,102 @@ def test_target_synchronization():
             online,
             target
         )
+
+
+@pytest.mark.parametrize(
+    "agent_class",
+    [DQNAgent, DDQNAgent, DuelingDQNAgent]
+)
+def test_network_output(agent_class):
+    agent = agent_class("Test", 509, 10)
+
+    states = np.zeros(
+        (4, 509),
+        dtype=np.float32
+    )
+
+    q_values = agent.model(
+        states,
+        training=False
+    )
+
+    assert q_values.shape == (4, 10)
+
+
+@pytest.mark.parametrize(
+    "agent_class",
+    [DQNAgent, DDQNAgent, DuelingDQNAgent]
+)
+def test_agent_learning(agent_class):
+    agent = agent_class("Test", 509, 10)
+
+    buffer = ReplayBuffer(seed=42)
+
+    for _ in range(32):
+        buffer.add(
+            state=np.zeros(509),
+            action=0,
+            reward=5.0,
+            next_state=np.ones(509),
+            terminated=True,
+            truncated=False,
+            next_action_mask=np.zeros(10, dtype=bool)
+        )
+
+    previous_weights = [
+        w.copy() for w in agent.model.get_weights()
+    ]
+
+    loss = agent.learn(buffer.sample(32))
+
+    assert np.isfinite(loss)
+    assert loss >= 0
+
+    assert any(
+        not np.array_equal(old, new)
+        for old, new in zip(
+            previous_weights,
+            agent.model.get_weights()
+        )
+    )
+
+
+@pytest.mark.parametrize(
+    "agent_class, expected",
+    [
+        (DQNAgent, 4.7),
+        (DDQNAgent, 3.8)
+    ]
+)
+def test_next_q_values(agent_class, expected):
+    agent = agent_class("Test", 509, 4)
+
+    online_weights = [
+        np.zeros_like(w)
+        for w in agent.model.get_weights()
+    ]
+
+    target_weights = [
+        np.zeros_like(w)
+        for w in agent.target_model.get_weights()
+    ]
+
+    online_weights[-1] = np.array(
+        [2.1, 5.2, 3.6, 4.3],
+        dtype=np.float32
+    )
+
+    target_weights[-1] = np.array(
+        [2.6, 3.8, 4.7, 4.1],
+        dtype=np.float32
+    )
+
+    agent.model.set_weights(online_weights)
+    agent.target_model.set_weights(target_weights)
+
+    states = tf.zeros((1, 509))
+    masks = tf.ones((1, 4), dtype=tf.bool)
+
+    next_q = agent._next_q_values(states, masks)
+
+    assert float(next_q.numpy()[0]) == pytest.approx(expected)
