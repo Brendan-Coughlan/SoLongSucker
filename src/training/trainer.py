@@ -24,15 +24,15 @@ def get_mask(env, masking_mode):
 
 class Trainer:
     def __init__(
-            self,
-            env,
-            agent: BaseAgent,
-            masking_mode="phase",
-            batch_size=32,
-            train_interval=10,
-            target_update_interval=500,
-            buffer_capacity=None,
-            seed=None
+        self,
+        env,
+        agent: BaseAgent,
+        masking_mode="phase",
+        batch_size=32,
+        train_interval=10,
+        target_update_interval=500,
+        buffer_capacity=None,
+        seed=None,
     ):
         if masking_mode not in ("none", "phase", "full"):
             raise ValueError(f"Unknown masking mode: {masking_mode}")
@@ -53,12 +53,15 @@ class Trainer:
 
         self.is_learning_agent = isinstance(agent, ValueBasedAgent)
 
-        self.buffer = ReplayBuffer(capacity=buffer_capacity, seed=seed) if self.is_learning_agent else None
+        self.buffer = (
+            ReplayBuffer(capacity=buffer_capacity, seed=seed)
+            if self.is_learning_agent
+            else None
+        )
 
         self.episodes_completed = 0
         self.total_steps = 0
         self.total_updates = 0
-
 
     def run_episode(self, seed=None):
         observation, _ = self.env.reset(seed=seed)
@@ -79,15 +82,28 @@ class Trainer:
 
             action = self.agent.select_action(observation, action_mask)
 
-            next_observation, rewards, terminated, truncated, info = self.env.step(action)
+            next_observation, rewards, terminated, truncated, info = self.env.step(
+                action
+            )
 
             for letter, reward in rewards.items():
                 total_rewards[letter] += reward
 
             if self.is_learning_agent:
-                self.buffer.add(observation, action, rewards[acting_player], next_observation, terminated, truncated, get_mask(self.env, self.masking_mode))
+                self.buffer.add(
+                    observation,
+                    action,
+                    rewards[acting_player],
+                    next_observation,
+                    terminated,
+                    truncated,
+                    get_mask(self.env, self.masking_mode),
+                )
 
-                if len(self.buffer) > self.batch_size and episode_step % self.train_interval == 0:
+                if (
+                    len(self.buffer) > self.batch_size
+                    and episode_step % self.train_interval == 0
+                ):
                     batch = self.buffer.sample(self.batch_size)
 
                     loss = self.agent.learn(batch)
@@ -101,17 +117,20 @@ class Trainer:
 
         return {
             "steps": episode_step,
-        "rewards": total_rewards,
-        "winner": self.env.winner,
-        "terminated": terminated,
-        "truncated": truncated,
-        "total_actions": self.env.total_actions,
-        "illegal_actions": self.env.illegal_actions,
-        "player_illegal_actions":self.env.player_illegal_actions.copy(),
-        "phase_illegal_actions": self.env.phase_illegal_actions.copy(),
-        "eliminated_players": self.env.eliminated_players,
-        "mean_loss": float(np.mean(losses)) if losses else None,
-        "learning_updates": len(losses),
-        "duration": time.perf_counter() - start_time,
-        "epsilon": self.agent.epsilon if self.is_learning_agent else None
+            "rewards": total_rewards,
+            "winner": self.env.winner,
+            "terminated": terminated,
+            "truncated": truncated,
+            "total_actions": self.env.total_actions,
+            "illegal_actions": self.env.illegal_actions,
+            "player_illegal_actions": self.env.player_illegal_actions.copy(),
+            "phase_illegal_actions": self.env.phase_illegal_actions.copy(),
+            "eliminated_players": self.env.eliminated_players,
+            "mean_loss": float(np.mean(losses)) if losses else None,
+            "learning_updates": len(losses),
+            "duration": time.perf_counter() - start_time,
+            "epsilon": self.agent.epsilon if self.is_learning_agent else None,
         }
+
+    def train(self):
+        pass
