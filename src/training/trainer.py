@@ -132,5 +132,54 @@ class Trainer:
             "epsilon": self.agent.epsilon if self.is_learning_agent else None,
         }
 
-    def train(self):
-        pass
+    def train(self, num_episodes, seed=None, log_interval=100):
+        if num_episodes <= 0 or log_interval <= 0:
+            raise ValueError("num_episodes and log_interval must be positive integers.")
+
+        results = []
+
+        for _ in range(num_episodes):
+            episode_index = self.episodes_completed
+
+            episode_seed = seed + episode_index if seed is not None else None
+
+            result = self.run_episode(seed=episode_seed)
+
+            result["episode_index"] = episode_index + 1
+            results.append(result)
+
+            if self.is_learning_agent:
+                self.agent.decay_epsilon()
+
+                if episode_index % self.target_update_interval == 0:
+                    self.agent.update_target_model()
+
+            self.episodes_completed += 1
+
+            if self.episodes_completed % log_interval == 0:
+                self._print_progress(result)
+
+        return results
+
+
+    def _print_progress(self, result):
+        total_reward = sum(result["rewards"].values())
+
+        illegal_rate = result["illegal_actions"] / max(result["total_actions"], 1)
+
+
+        message = (
+            f"Episode: {result['episode']} | "
+            f"Steps: {result['steps']} | "
+            f"Reward: {total_reward:.2f} | "
+            f"Illegal: {illegal_rate:.2%} | "
+            f"Winner: {result['winner']}"
+        )
+
+        if result["epsilon"] is not None:
+            message += f" | Epsilon: {result['epsilon']:.4f}"
+
+        if result["mean_loss"] is not None:
+            message += f" | Loss: {result['mean_loss']:.4f}"
+
+        print(message)
