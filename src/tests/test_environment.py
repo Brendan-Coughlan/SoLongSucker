@@ -1,7 +1,7 @@
 import numpy as np
 import pytest
 
-from src.environment.so_long_sucker_env import SoLongSuckerEnv, GameState, Player
+from environment.so_long_sucker_env import SoLongSuckerEnv, GameState, Player
 
 def test_reset():
     env = SoLongSuckerEnv()

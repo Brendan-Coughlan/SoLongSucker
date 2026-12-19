@@ -1,7 +1,7 @@
 import numpy as np
 import pytest
 
-from src.training.replay_buffer import ReplayBuffer
+from training.replay_buffer import ReplayBuffer
 
 
 def add_transition(buffer, action=0):
