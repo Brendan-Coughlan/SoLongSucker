@@ -1,37 +1,52 @@
+import numpy as np
+import tensorflow as tf
+
 from environment.so_long_sucker_env import SoLongSuckerEnv
-from agents.random_agent import RandomAgent
+from agents.dqn_agent import DQNAgent
+from training.trainer import Trainer
 
 
 def main():
-    env = SoLongSuckerEnv(max_steps=200, expanded_observation=True)
-    observation, info = env.reset()
+    tf.keras.utils.set_random_seed(42)
 
-    agents = {
-        letter: RandomAgent(name=f"Random_{letter}", state_size=env.observation_space.shape[0], action_size=env.action_space.n, seed=42 + i)
-        for i, letter in enumerate(env.PLAYER_LETTERS)
-    }
+    env = SoLongSuckerEnv(max_steps=200, expanded_observation=False)
+    agent = DQNAgent(
+        name="DQN",
+        state_size=env.observation_space.shape[0],
+        action_size=env.action_space.n,
+        seed=42
+    )
 
-    total_rewards = {letter: 0 for letter in env.PLAYER_LETTERS}
+    trainer = Trainer(
+        env=env,
+        agent=agent,
+        masking_mode="phase",
+        batch_size=32,
+        train_interval=10,
+        target_update_interval=500,
+        seed=42
+    )
 
-    while True:
-        player = env.players[env.current_player_index]
-        agent = agents[player.letter]
+    results = trainer.train(num_episodes=1000, seed=42, log_interval=100)
 
-        action = agent.act(observation, action_mask=env.get_action_mask())
+    agent.save("models/dqn.weights.h5")
 
-        observation, reward, terminated, truncated, info = env.step(action)
+    print("\nTraining Summary")
+    print("-" * 40)
 
-        for letter, reward in reward.items():
-            total_rewards[letter] += reward
+    print("Episodes:", len(results))
+    print("Total steps:", trainer.total_steps)
+    print("Learning updates:", trainer.total_updates)
+    print("Replay buffer size:", len(trainer.buffer))
+    print("Final epsilon:", agent.epsilon)
 
-        if terminated or truncated:
-            break
+    print("Average episode length:", np.mean([r["steps"] for r in results]))
 
-    print("Winner:", env.winner)
-    print("Steps:", env.elapsed_steps)
-    print("Rewards:", total_rewards)
-    print("Illegal actions:", env.illegal_actions)
+    print("Completed games:", sum(r["terminated"] for r in results))
 
+    print("Truncated games:", sum(r["truncated"] for r in results))
+
+    print("Illegal action rate:", sum(r["illegal_actions"] for r in results) / sum(r["total_actions"] for r in results))
     env.close()
 
 

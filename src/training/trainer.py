@@ -80,7 +80,7 @@ class Trainer:
 
             action_mask = get_mask(self.env, self.masking_mode)
 
-            action = self.agent.select_action(observation, action_mask)
+            action = self.agent.act(observation, action_mask)
 
             next_observation, rewards, terminated, truncated, info = self.env.step(
                 action
@@ -169,7 +169,7 @@ class Trainer:
 
 
         message = (
-            f"Episode: {result['episode']} | "
+            f"Episode: {result['episode_index']} | "
             f"Steps: {result['steps']} | "
             f"Reward: {total_reward:.2f} | "
             f"Illegal: {illegal_rate:.2%} | "
