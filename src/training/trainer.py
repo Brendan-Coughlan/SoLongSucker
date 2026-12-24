@@ -82,9 +82,7 @@ class Trainer:
 
             action = self.agent.act(observation, action_mask)
 
-            next_observation, rewards, terminated, truncated, info = self.env.step(
-                action
-            )
+            next_observation, rewards, terminated, truncated, info = self.env.step(action)
 
             for letter, reward in rewards.items():
                 total_rewards[letter] += reward
@@ -100,10 +98,7 @@ class Trainer:
                     get_mask(self.env, self.masking_mode),
                 )
 
-                if (
-                    len(self.buffer) > self.batch_size
-                    and episode_step % self.train_interval == 0
-                ):
+                if len(self.buffer) > self.batch_size and episode_step % self.train_interval == 0:
                     batch = self.buffer.sample(self.batch_size)
 
                     loss = self.agent.learn(batch)
@@ -166,7 +161,6 @@ class Trainer:
         total_reward = sum(result["rewards"].values())
 
         illegal_rate = result["illegal_actions"] / max(result["total_actions"], 1)
-
 
         message = (
             f"Episode: {result['episode_index']} | "
