@@ -8,5 +8,5 @@ class BaseAgent(ABC):
         self.action_size = action_size
 
     @abstractmethod
-    def act(self, observation: np.ndarray, action_mask: np.ndarray | None = None) -> int:
+    def act(self, observation: np.ndarray, action_mask: np.ndarray | None = None, explore: bool = True) -> int:
         pass

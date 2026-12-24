@@ -9,7 +9,7 @@ class RandomAgent(BaseAgent):
 
         self.rng = np.random.default_rng(seed)
 
-    def act(self, observation, action_mask=None):
+    def act(self, observation, action_mask=None, explore=True):
         if action_mask is None:
             return int(self.rng.integers(self.action_size))
 
