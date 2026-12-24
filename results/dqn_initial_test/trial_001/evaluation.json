@@ -1,0 +1,1922 @@
+[
+  {
+    "steps": 200,
+    "rewards": {
+      "A": -915.0,
+      "B": 5.0,
+      "C": 10.0,
+      "D": 20.0
+    },
+    "winner": null,
+    "terminated": false,
+    "truncated": true,
+    "total_actions": 200,
+    "illegal_actions": 188,
+    "player_actions": {
+      "A": 193.0,
+      "B": 1.0,
+      "C": 2.0,
+      "D": 4.0
+    },
+    "player_illegal_actions": {
+      "A": 188,
+      "B": 0,
+      "C": 0,
+      "D": 0
+    },
+    "phase_illegal_actions": {
+      "CHOOSE_PILE": 0,
+      "CHOOSE_CHIP": 0,
+      "CHOOSE_NEXT_PLAYER": 188,
+      "ELIMINATE_CHIP": 0
+    },
+    "duration": 0.292331099999501,
+    "agents": {
+      "A": "DQN",
+      "B": "Random",
+      "C": "Random",
+      "D": "Random"
+    },
+    "masking_modes": {
+      "A": "phase",
+      "B": "phase",
+      "C": "phase",
+      "D": "phase"
+    },
+    "episode": 1,
+    "seed": 100042,
+    "focal_player": "A"
+  },
+  {
+    "steps": 200,
+    "rewards": {
+      "A": -905.0,
+      "B": 10.0,
+      "C": 10.0,
+      "D": 15.0
+    },
+    "winner": null,
+    "terminated": false,
+    "truncated": true,
+    "total_actions": 200,
+    "illegal_actions": 187,
+    "player_actions": {
+      "A": 191.0,
+      "B": 2.0,
+      "C": 2.0,
+      "D": 5.0
+    },
+    "player_illegal_actions": {
+      "A": 186,
+      "B": 0,
+      "C": 0,
+      "D": 1
+    },
+    "phase_illegal_actions": {
+      "CHOOSE_PILE": 0,
+      "CHOOSE_CHIP": 0,
+      "CHOOSE_NEXT_PLAYER": 187,
+      "ELIMINATE_CHIP": 0
+    },
+    "duration": 0.2838288000002649,
+    "agents": {
+      "A": "DQN",
+      "B": "Random",
+      "C": "Random",
+      "D": "Random"
+    },
+    "masking_modes": {
+      "A": "phase",
+      "B": "phase",
+      "C": "phase",
+      "D": "phase"
+    },
+    "episode": 2,
+    "seed": 100043,
+    "focal_player": "A"
+  },
+  {
+    "steps": 200,
+    "rewards": {
+      "A": -920.0,
+      "B": 10.0,
+      "C": 10.0,
+      "D": 5.0
+    },
+    "winner": null,
+    "terminated": false,
+    "truncated": true,
+    "total_actions": 200,
+    "illegal_actions": 189,
+    "player_actions": {
+      "A": 193.0,
+      "B": 2.0,
+      "C": 2.0,
+      "D": 3.0
+    },
+    "player_illegal_actions": {
+      "A": 188,
+      "B": 0,
+      "C": 0,
+      "D": 1
+    },
+    "phase_illegal_actions": {
+      "CHOOSE_PILE": 0,
+      "CHOOSE_CHIP": 0,
+      "CHOOSE_NEXT_PLAYER": 189,
+      "ELIMINATE_CHIP": 0
+    },
+    "duration": 0.285017300000618,
+    "agents": {
+      "A": "DQN",
+      "B": "Random",
+      "C": "Random",
+      "D": "Random"
+    },
+    "masking_modes": {
+      "A": "phase",
+      "B": "phase",
+      "C": "phase",
+      "D": "phase"
+    },
+    "episode": 3,
+    "seed": 100044,
+    "focal_player": "A"
+  },
+  {
+    "steps": 200,
+    "rewards": {
+      "A": -768.6042815034591,
+      "B": 14.067740778717594,
+      "C": 21.334818527800984,
+      "D": 35.19920296236086
+    },
+    "winner": null,
+    "terminated": false,
+    "truncated": true,
+    "total_actions": 200,
+    "illegal_actions": 165,
+    "player_actions": {
+      "A": 164.0,
+      "B": 19.0,
+      "C": 6.0,
+      "D": 11.0
+    },
+    "player_illegal_actions": {
+      "A": 157,
+      "B": 7,
+      "C": 0,
+      "D": 1
+    },
+    "phase_illegal_actions": {
+      "CHOOSE_PILE": 0,
+      "CHOOSE_CHIP": 0,
+      "CHOOSE_NEXT_PLAYER": 164,
+      "ELIMINATE_CHIP": 1
+    },
+    "duration": 0.24495120000028692,
+    "agents": {
+      "A": "DQN",
+      "B": "Random",
+      "C": "Random",
+      "D": "Random"
+    },
+    "masking_modes": {
+      "A": "phase",
+      "B": "phase",
+      "C": "phase",
+      "D": "phase"
+    },
+    "episode": 4,
+    "seed": 100045,
+    "focal_player": "A"
+  },
+  {
+    "steps": 200,
+    "rewards": {
+      "A": -905.0,
+      "B": 10.0,
+      "C": 15.0,
+      "D": 10.0
+    },
+    "winner": null,
+    "terminated": false,
+    "truncated": true,
+    "total_actions": 200,
+    "illegal_actions": 187,
+    "player_actions": {
+      "A": 191.0,
+      "B": 2.0,
+      "C": 5.0,
+      "D": 2.0
+    },
+    "player_illegal_actions": {
+      "A": 186,
+      "B": 0,
+      "C": 1,
+      "D": 0
+    },
+    "phase_illegal_actions": {
+      "CHOOSE_PILE": 0,
+      "CHOOSE_CHIP": 0,
+      "CHOOSE_NEXT_PLAYER": 187,
+      "ELIMINATE_CHIP": 0
+    },
+    "duration": 0.2846789999985049,
+    "agents": {
+      "A": "DQN",
+      "B": "Random",
+      "C": "Random",
+      "D": "Random"
+    },
+    "masking_modes": {
+      "A": "phase",
+      "B": "phase",
+      "C": "phase",
+      "D": "phase"
+    },
+    "episode": 5,
+    "seed": 100046,
+    "focal_player": "A"
+  },
+  {
+    "steps": 200,
+    "rewards": {
+      "A": -915.0,
+      "B": 0.0,
+      "C": 0.0,
+      "D": 5.0
+    },
+    "winner": null,
+    "terminated": false,
+    "truncated": true,
+    "total_actions": 200,
+    "illegal_actions": 191,
+    "player_actions": {
+      "A": 193.0,
+      "B": 4.0,
+      "C": 0.0,
+      "D": 3.0
+    },
+    "player_illegal_actions": {
+      "A": 188,
+      "B": 2,
+      "C": 0,
+      "D": 1
+    },
+    "phase_illegal_actions": {
+      "CHOOSE_PILE": 0,
+      "CHOOSE_CHIP": 0,
+      "CHOOSE_NEXT_PLAYER": 191,
+      "ELIMINATE_CHIP": 0
+    },
+    "duration": 0.2833989999999176,
+    "agents": {
+      "A": "DQN",
+      "B": "Random",
+      "C": "Random",
+      "D": "Random"
+    },
+    "masking_modes": {
+      "A": "phase",
+      "B": "phase",
+      "C": "phase",
+      "D": "phase"
+    },
+    "episode": 6,
+    "seed": 100047,
+    "focal_player": "A"
+  },
+  {
+    "steps": 200,
+    "rewards": {
+      "A": -895.0,
+      "B": 0.0,
+      "C": 0.0,
+      "D": 10.0
+    },
+    "winner": null,
+    "terminated": false,
+    "truncated": true,
+    "total_actions": 200,
+    "illegal_actions": 188,
+    "player_actions": {
+      "A": 190.0,
+      "B": 0.0,
+      "C": 8.0,
+      "D": 2.0
+    },
+    "player_illegal_actions": {
+      "A": 184,
+      "B": 0,
+      "C": 4,
+      "D": 0
+    },
+    "phase_illegal_actions": {
+      "CHOOSE_PILE": 0,
+      "CHOOSE_CHIP": 0,
+      "CHOOSE_NEXT_PLAYER": 188,
+      "ELIMINATE_CHIP": 0
+    },
+    "duration": 0.27520869999898423,
+    "agents": {
+      "A": "DQN",
+      "B": "Random",
+      "C": "Random",
+      "D": "Random"
+    },
+    "masking_modes": {
+      "A": "phase",
+      "B": "phase",
+      "C": "phase",
+      "D": "phase"
+    },
+    "episode": 7,
+    "seed": 100048,
+    "focal_player": "A"
+  },
+  {
+    "steps": 200,
+    "rewards": {
+      "A": -825.3318903318903,
+      "B": 14.16511117660543,
+      "C": 24.239991933646433,
+      "D": 7.407407407407408
+    },
+    "winner": null,
+    "terminated": false,
+    "truncated": true,
+    "total_actions": 200,
+    "illegal_actions": 175,
+    "player_actions": {
+      "A": 170.0,
+      "B": 10.0,
+      "C": 12.0,
+      "D": 8.0
+    },
+    "player_illegal_actions": {
+      "A": 167,
+      "B": 3,
+      "C": 2,
+      "D": 3
+    },
+    "phase_illegal_actions": {
+      "CHOOSE_PILE": 0,
+      "CHOOSE_CHIP": 0,
+      "CHOOSE_NEXT_PLAYER": 175,
+      "ELIMINATE_CHIP": 0
+    },
+    "duration": 0.2741717000008066,
+    "agents": {
+      "A": "DQN",
+      "B": "Random",
+      "C": "Random",
+      "D": "Random"
+    },
+    "masking_modes": {
+      "A": "phase",
+      "B": "phase",
+      "C": "phase",
+      "D": "phase"
+    },
+    "episode": 8,
+    "seed": 100049,
+    "focal_player": "A"
+  },
+  {
+    "steps": 200,
+    "rewards": {
+      "A": -930.0,
+      "B": 0.0,
+      "C": 10.0,
+      "D": 10.0
+    },
+    "winner": null,
+    "terminated": false,
+    "truncated": true,
+    "total_actions": 200,
+    "illegal_actions": 191,
+    "player_actions": {
+      "A": 196.0,
+      "B": 0.0,
+      "C": 2.0,
+      "D": 2.0
+    },
+    "player_illegal_actions": {
+      "A": 191,
+      "B": 0,
+      "C": 0,
+      "D": 0
+    },
+    "phase_illegal_actions": {
+      "CHOOSE_PILE": 0,
+      "CHOOSE_CHIP": 0,
+      "CHOOSE_NEXT_PLAYER": 186,
+      "ELIMINATE_CHIP": 5
+    },
+    "duration": 0.305404599999747,
+    "agents": {
+      "A": "DQN",
+      "B": "Random",
+      "C": "Random",
+      "D": "Random"
+    },
+    "masking_modes": {
+      "A": "phase",
+      "B": "phase",
+      "C": "phase",
+      "D": "phase"
+    },
+    "episode": 9,
+    "seed": 100050,
+    "focal_player": "A"
+  },
+  {
+    "steps": 200,
+    "rewards": {
+      "A": -980.0,
+      "B": 0.0,
+      "C": 0.0,
+      "D": 10.0
+    },
+    "winner": null,
+    "terminated": false,
+    "truncated": true,
+    "total_actions": 200,
+    "illegal_actions": 197,
+    "player_actions": {
+      "A": 198.0,
+      "B": 0.0,
+      "C": 0.0,
+      "D": 2.0
+    },
+    "player_illegal_actions": {
+      "A": 197,
+      "B": 0,
+      "C": 0,
+      "D": 0
+    },
+    "phase_illegal_actions": {
+      "CHOOSE_PILE": 0,
+      "CHOOSE_CHIP": 0,
+      "CHOOSE_NEXT_PLAYER": 197,
+      "ELIMINATE_CHIP": 0
+    },
+    "duration": 0.30822209999860206,
+    "agents": {
+      "A": "DQN",
+      "B": "Random",
+      "C": "Random",
+      "D": "Random"
+    },
+    "masking_modes": {
+      "A": "phase",
+      "B": "phase",
+      "C": "phase",
+      "D": "phase"
+    },
+    "episode": 10,
+    "seed": 100051,
+    "focal_player": "A"
+  },
+  {
+    "steps": 200,
+    "rewards": {
+      "A": 10.0,
+      "B": -840.8169129720854,
+      "C": -5.2086076595880515,
+      "D": 17.26010101010101
+    },
+    "winner": null,
+    "terminated": false,
+    "truncated": true,
+    "total_actions": 200,
+    "illegal_actions": 180,
+    "player_actions": {
+      "A": 2.0,
+      "B": 174.0,
+      "C": 16.0,
+      "D": 8.0
+    },
+    "player_illegal_actions": {
+      "A": 0,
+      "B": 170,
+      "C": 8,
+      "D": 2
+    },
+    "phase_illegal_actions": {
+      "CHOOSE_PILE": 0,
+      "CHOOSE_CHIP": 170,
+      "CHOOSE_NEXT_PLAYER": 4,
+      "ELIMINATE_CHIP": 6
+    },
+    "duration": 0.2617544999993697,
+    "agents": {
+      "A": "Random",
+      "B": "DQN",
+      "C": "Random",
+      "D": "Random"
+    },
+    "masking_modes": {
+      "A": "phase",
+      "B": "phase",
+      "C": "phase",
+      "D": "phase"
+    },
+    "episode": 1,
+    "seed": 100042,
+    "focal_player": "B"
+  },
+  {
+    "steps": 200,
+    "rewards": {
+      "A": 37.551342474755046,
+      "B": -686.089381561216,
+      "C": 13.264176068353253,
+      "D": -2.5303624947457557
+    },
+    "winner": null,
+    "terminated": false,
+    "truncated": true,
+    "total_actions": 200,
+    "illegal_actions": 152,
+    "player_actions": {
+      "A": 23.0,
+      "B": 145.0,
+      "C": 9.0,
+      "D": 23.0
+    },
+    "player_illegal_actions": {
+      "A": 1,
+      "B": 140,
+      "C": 2,
+      "D": 9
+    },
+    "phase_illegal_actions": {
+      "CHOOSE_PILE": 0,
+      "CHOOSE_CHIP": 3,
+      "CHOOSE_NEXT_PLAYER": 16,
+      "ELIMINATE_CHIP": 133
+    },
+    "duration": 0.20988820000093256,
+    "agents": {
+      "A": "Random",
+      "B": "DQN",
+      "C": "Random",
+      "D": "Random"
+    },
+    "masking_modes": {
+      "A": "phase",
+      "B": "phase",
+      "C": "phase",
+      "D": "phase"
+    },
+    "episode": 2,
+    "seed": 100043,
+    "focal_player": "B"
+  },
+  {
+    "steps": 200,
+    "rewards": {
+      "A": 26.061634443987387,
+      "B": -836.0924301494476,
+      "C": 13.623188405797102,
+      "D": 15.0
+    },
+    "winner": null,
+    "terminated": false,
+    "truncated": true,
+    "total_actions": 200,
+    "illegal_actions": 177,
+    "player_actions": {
+      "A": 8.0,
+      "B": 180.0,
+      "C": 7.0,
+      "D": 5.0
+    },
+    "player_illegal_actions": {
+      "A": 1,
+      "B": 173,
+      "C": 2,
+      "D": 1
+    },
+    "phase_illegal_actions": {
+      "CHOOSE_PILE": 0,
+      "CHOOSE_CHIP": 0,
+      "CHOOSE_NEXT_PLAYER": 4,
+      "ELIMINATE_CHIP": 173
+    },
+    "duration": 0.269153200000801,
+    "agents": {
+      "A": "Random",
+      "B": "DQN",
+      "C": "Random",
+      "D": "Random"
+    },
+    "masking_modes": {
+      "A": "phase",
+      "B": "phase",
+      "C": "phase",
+      "D": "phase"
+    },
+    "episode": 3,
+    "seed": 100044,
+    "focal_player": "B"
+  },
+  {
+    "steps": 200,
+    "rewards": {
+      "A": 20.0,
+      "B": -940.0,
+      "C": 0.0,
+      "D": 10.0
+    },
+    "winner": null,
+    "terminated": false,
+    "truncated": true,
+    "total_actions": 200,
+    "illegal_actions": 191,
+    "player_actions": {
+      "A": 4.0,
+      "B": 194.0,
+      "C": 0.0,
+      "D": 2.0
+    },
+    "player_illegal_actions": {
+      "A": 0,
+      "B": 191,
+      "C": 0,
+      "D": 0
+    },
+    "phase_illegal_actions": {
+      "CHOOSE_PILE": 0,
+      "CHOOSE_CHIP": 0,
+      "CHOOSE_NEXT_PLAYER": 5,
+      "ELIMINATE_CHIP": 186
+    },
+    "duration": 0.27635019999979704,
+    "agents": {
+      "A": "Random",
+      "B": "DQN",
+      "C": "Random",
+      "D": "Random"
+    },
+    "masking_modes": {
+      "A": "phase",
+      "B": "phase",
+      "C": "phase",
+      "D": "phase"
+    },
+    "episode": 4,
+    "seed": 100045,
+    "focal_player": "B"
+  },
+  {
+    "steps": 200,
+    "rewards": {
+      "A": 0.0,
+      "B": -955.0,
+      "C": 0.0,
+      "D": 5.0
+    },
+    "winner": null,
+    "terminated": false,
+    "truncated": true,
+    "total_actions": 200,
+    "illegal_actions": 195,
+    "player_actions": {
+      "A": 0.0,
+      "B": 197.0,
+      "C": 0.0,
+      "D": 3.0
+    },
+    "player_illegal_actions": {
+      "A": 0,
+      "B": 194,
+      "C": 0,
+      "D": 1
+    },
+    "phase_illegal_actions": {
+      "CHOOSE_PILE": 0,
+      "CHOOSE_CHIP": 0,
+      "CHOOSE_NEXT_PLAYER": 1,
+      "ELIMINATE_CHIP": 194
+    },
+    "duration": 0.285712799999601,
+    "agents": {
+      "A": "Random",
+      "B": "DQN",
+      "C": "Random",
+      "D": "Random"
+    },
+    "masking_modes": {
+      "A": "phase",
+      "B": "phase",
+      "C": "phase",
+      "D": "phase"
+    },
+    "episode": 5,
+    "seed": 100046,
+    "focal_player": "B"
+  },
+  {
+    "steps": 200,
+    "rewards": {
+      "A": 5.0,
+      "B": -945.0,
+      "C": 0.0,
+      "D": 10.0
+    },
+    "winner": null,
+    "terminated": false,
+    "truncated": true,
+    "total_actions": 200,
+    "illegal_actions": 193,
+    "player_actions": {
+      "A": 3.0,
+      "B": 195.0,
+      "C": 0.0,
+      "D": 2.0
+    },
+    "player_illegal_actions": {
+      "A": 1,
+      "B": 192,
+      "C": 0,
+      "D": 0
+    },
+    "phase_illegal_actions": {
+      "CHOOSE_PILE": 0,
+      "CHOOSE_CHIP": 0,
+      "CHOOSE_NEXT_PLAYER": 1,
+      "ELIMINATE_CHIP": 192
+    },
+    "duration": 0.2767474000011134,
+    "agents": {
+      "A": "Random",
+      "B": "DQN",
+      "C": "Random",
+      "D": "Random"
+    },
+    "masking_modes": {
+      "A": "phase",
+      "B": "phase",
+      "C": "phase",
+      "D": "phase"
+    },
+    "episode": 6,
+    "seed": 100047,
+    "focal_player": "B"
+  },
+  {
+    "steps": 200,
+    "rewards": {
+      "A": -15.0,
+      "B": -915.0,
+      "C": 5.0,
+      "D": 5.0
+    },
+    "winner": null,
+    "terminated": false,
+    "truncated": true,
+    "total_actions": 200,
+    "illegal_actions": 192,
+    "player_actions": {
+      "A": 7.0,
+      "B": 189.0,
+      "C": 3.0,
+      "D": 1.0
+    },
+    "player_illegal_actions": {
+      "A": 5,
+      "B": 186,
+      "C": 1,
+      "D": 0
+    },
+    "phase_illegal_actions": {
+      "CHOOSE_PILE": 0,
+      "CHOOSE_CHIP": 0,
+      "CHOOSE_NEXT_PLAYER": 6,
+      "ELIMINATE_CHIP": 186
+    },
+    "duration": 0.27463929999976244,
+    "agents": {
+      "A": "Random",
+      "B": "DQN",
+      "C": "Random",
+      "D": "Random"
+    },
+    "masking_modes": {
+      "A": "phase",
+      "B": "phase",
+      "C": "phase",
+      "D": "phase"
+    },
+    "episode": 7,
+    "seed": 100048,
+    "focal_player": "B"
+  },
+  {
+    "steps": 200,
+    "rewards": {
+      "A": 0.0,
+      "B": -935.0,
+      "C": 10.0,
+      "D": 15.0
+    },
+    "winner": null,
+    "terminated": false,
+    "truncated": true,
+    "total_actions": 200,
+    "illegal_actions": 191,
+    "player_actions": {
+      "A": 0.0,
+      "B": 193.0,
+      "C": 2.0,
+      "D": 5.0
+    },
+    "player_illegal_actions": {
+      "A": 0,
+      "B": 190,
+      "C": 0,
+      "D": 1
+    },
+    "phase_illegal_actions": {
+      "CHOOSE_PILE": 0,
+      "CHOOSE_CHIP": 0,
+      "CHOOSE_NEXT_PLAYER": 1,
+      "ELIMINATE_CHIP": 190
+    },
+    "duration": 0.27467630000137433,
+    "agents": {
+      "A": "Random",
+      "B": "DQN",
+      "C": "Random",
+      "D": "Random"
+    },
+    "masking_modes": {
+      "A": "phase",
+      "B": "phase",
+      "C": "phase",
+      "D": "phase"
+    },
+    "episode": 8,
+    "seed": 100049,
+    "focal_player": "B"
+  },
+  {
+    "steps": 200,
+    "rewards": {
+      "A": 10.0,
+      "B": -935.0,
+      "C": 10.0,
+      "D": 5.0
+    },
+    "winner": null,
+    "terminated": false,
+    "truncated": true,
+    "total_actions": 200,
+    "illegal_actions": 191,
+    "player_actions": {
+      "A": 2.0,
+      "B": 193.0,
+      "C": 2.0,
+      "D": 3.0
+    },
+    "player_illegal_actions": {
+      "A": 0,
+      "B": 190,
+      "C": 0,
+      "D": 1
+    },
+    "phase_illegal_actions": {
+      "CHOOSE_PILE": 0,
+      "CHOOSE_CHIP": 0,
+      "CHOOSE_NEXT_PLAYER": 1,
+      "ELIMINATE_CHIP": 190
+    },
+    "duration": 0.29016630000114674,
+    "agents": {
+      "A": "Random",
+      "B": "DQN",
+      "C": "Random",
+      "D": "Random"
+    },
+    "masking_modes": {
+      "A": "phase",
+      "B": "phase",
+      "C": "phase",
+      "D": "phase"
+    },
+    "episode": 9,
+    "seed": 100050,
+    "focal_player": "B"
+  },
+  {
+    "steps": 200,
+    "rewards": {
+      "A": 20.0,
+      "B": -920.6140350877192,
+      "C": 9.531590413943356,
+      "D": 20.0
+    },
+    "winner": null,
+    "terminated": false,
+    "truncated": true,
+    "total_actions": 200,
+    "illegal_actions": 187,
+    "player_actions": {
+      "A": 4.0,
+      "B": 190.0,
+      "C": 2.0,
+      "D": 4.0
+    },
+    "player_illegal_actions": {
+      "A": 0,
+      "B": 187,
+      "C": 0,
+      "D": 0
+    },
+    "phase_illegal_actions": {
+      "CHOOSE_PILE": 0,
+      "CHOOSE_CHIP": 0,
+      "CHOOSE_NEXT_PLAYER": 6,
+      "ELIMINATE_CHIP": 181
+    },
+    "duration": 0.284247100000357,
+    "agents": {
+      "A": "Random",
+      "B": "DQN",
+      "C": "Random",
+      "D": "Random"
+    },
+    "masking_modes": {
+      "A": "phase",
+      "B": "phase",
+      "C": "phase",
+      "D": "phase"
+    },
+    "episode": 10,
+    "seed": 100051,
+    "focal_player": "B"
+  },
+  {
+    "steps": 200,
+    "rewards": {
+      "A": 29.531590413943356,
+      "B": 10.0,
+      "C": -876.2121212121212,
+      "D": 3.3542188805346704
+    },
+    "winner": null,
+    "terminated": false,
+    "truncated": true,
+    "total_actions": 200,
+    "illegal_actions": 183,
+    "player_actions": {
+      "A": 6.0,
+      "B": 2.0,
+      "C": 181.0,
+      "D": 11.0
+    },
+    "player_illegal_actions": {
+      "A": 0,
+      "B": 0,
+      "C": 178,
+      "D": 5
+    },
+    "phase_illegal_actions": {
+      "CHOOSE_PILE": 0,
+      "CHOOSE_CHIP": 0,
+      "CHOOSE_NEXT_PLAYER": 183,
+      "ELIMINATE_CHIP": 0
+    },
+    "duration": 0.26341619999948307,
+    "agents": {
+      "A": "Random",
+      "B": "Random",
+      "C": "DQN",
+      "D": "Random"
+    },
+    "masking_modes": {
+      "A": "phase",
+      "B": "phase",
+      "C": "phase",
+      "D": "phase"
+    },
+    "episode": 1,
+    "seed": 100042,
+    "focal_player": "C"
+  },
+  {
+    "steps": 200,
+    "rewards": {
+      "A": 19.287925696594428,
+      "B": 0.0,
+      "C": -842.1264367816092,
+      "D": 0.07160110420979926
+    },
+    "winner": null,
+    "terminated": false,
+    "truncated": true,
+    "total_actions": 200,
+    "illegal_actions": 181,
+    "player_actions": {
+      "A": 5.0,
+      "B": 8.0,
+      "C": 174.0,
+      "D": 13.0
+    },
+    "player_illegal_actions": {
+      "A": 0,
+      "B": 4,
+      "C": 171,
+      "D": 6
+    },
+    "phase_illegal_actions": {
+      "CHOOSE_PILE": 0,
+      "CHOOSE_CHIP": 0,
+      "CHOOSE_NEXT_PLAYER": 7,
+      "ELIMINATE_CHIP": 174
+    },
+    "duration": 0.255435099999886,
+    "agents": {
+      "A": "Random",
+      "B": "Random",
+      "C": "DQN",
+      "D": "Random"
+    },
+    "masking_modes": {
+      "A": "phase",
+      "B": "phase",
+      "C": "phase",
+      "D": "phase"
+    },
+    "episode": 2,
+    "seed": 100043,
+    "focal_player": "C"
+  },
+  {
+    "steps": 200,
+    "rewards": {
+      "A": 10.0,
+      "B": 0.0,
+      "C": -915.0980392156863,
+      "D": 15.0
+    },
+    "winner": null,
+    "terminated": false,
+    "truncated": true,
+    "total_actions": 200,
+    "illegal_actions": 189,
+    "player_actions": {
+      "A": 6.0,
+      "B": 0.0,
+      "C": 189.0,
+      "D": 5.0
+    },
+    "player_illegal_actions": {
+      "A": 2,
+      "B": 0,
+      "C": 186,
+      "D": 1
+    },
+    "phase_illegal_actions": {
+      "CHOOSE_PILE": 0,
+      "CHOOSE_CHIP": 0,
+      "CHOOSE_NEXT_PLAYER": 6,
+      "ELIMINATE_CHIP": 183
+    },
+    "duration": 0.2860230000005686,
+    "agents": {
+      "A": "Random",
+      "B": "Random",
+      "C": "DQN",
+      "D": "Random"
+    },
+    "masking_modes": {
+      "A": "phase",
+      "B": "phase",
+      "C": "phase",
+      "D": "phase"
+    },
+    "episode": 3,
+    "seed": 100044,
+    "focal_player": "C"
+  },
+  {
+    "steps": 200,
+    "rewards": {
+      "A": 33.449077725393515,
+      "B": -15.221661054994385,
+      "C": -793.9258312020461,
+      "D": 29.901960784313726
+    },
+    "winner": null,
+    "terminated": false,
+    "truncated": true,
+    "total_actions": 200,
+    "illegal_actions": 173,
+    "player_actions": {
+      "A": 12.0,
+      "B": 8.0,
+      "C": 174.0,
+      "D": 6.0
+    },
+    "player_illegal_actions": {
+      "A": 2,
+      "B": 5,
+      "C": 166,
+      "D": 0
+    },
+    "phase_illegal_actions": {
+      "CHOOSE_PILE": 0,
+      "CHOOSE_CHIP": 0,
+      "CHOOSE_NEXT_PLAYER": 173,
+      "ELIMINATE_CHIP": 0
+    },
+    "duration": 0.26361089999954856,
+    "agents": {
+      "A": "Random",
+      "B": "Random",
+      "C": "DQN",
+      "D": "Random"
+    },
+    "masking_modes": {
+      "A": "phase",
+      "B": "phase",
+      "C": "phase",
+      "D": "phase"
+    },
+    "episode": 4,
+    "seed": 100045,
+    "focal_player": "C"
+  },
+  {
+    "steps": 200,
+    "rewards": {
+      "A": 10.0,
+      "B": 20.0,
+      "C": -925.0,
+      "D": 5.0
+    },
+    "winner": null,
+    "terminated": false,
+    "truncated": true,
+    "total_actions": 200,
+    "illegal_actions": 189,
+    "player_actions": {
+      "A": 2.0,
+      "B": 4.0,
+      "C": 191.0,
+      "D": 3.0
+    },
+    "player_illegal_actions": {
+      "A": 0,
+      "B": 0,
+      "C": 188,
+      "D": 1
+    },
+    "phase_illegal_actions": {
+      "CHOOSE_PILE": 0,
+      "CHOOSE_CHIP": 0,
+      "CHOOSE_NEXT_PLAYER": 1,
+      "ELIMINATE_CHIP": 188
+    },
+    "duration": 0.27263090000087686,
+    "agents": {
+      "A": "Random",
+      "B": "Random",
+      "C": "DQN",
+      "D": "Random"
+    },
+    "masking_modes": {
+      "A": "phase",
+      "B": "phase",
+      "C": "phase",
+      "D": "phase"
+    },
+    "episode": 5,
+    "seed": 100046,
+    "focal_player": "C"
+  },
+  {
+    "steps": 200,
+    "rewards": {
+      "A": 0.0,
+      "B": 10.0,
+      "C": -915.0,
+      "D": 15.0
+    },
+    "winner": null,
+    "terminated": false,
+    "truncated": true,
+    "total_actions": 200,
+    "illegal_actions": 189,
+    "player_actions": {
+      "A": 4.0,
+      "B": 2.0,
+      "C": 189.0,
+      "D": 5.0
+    },
+    "player_illegal_actions": {
+      "A": 2,
+      "B": 0,
+      "C": 186,
+      "D": 1
+    },
+    "phase_illegal_actions": {
+      "CHOOSE_PILE": 0,
+      "CHOOSE_CHIP": 0,
+      "CHOOSE_NEXT_PLAYER": 3,
+      "ELIMINATE_CHIP": 186
+    },
+    "duration": 0.2806841000001441,
+    "agents": {
+      "A": "Random",
+      "B": "Random",
+      "C": "DQN",
+      "D": "Random"
+    },
+    "masking_modes": {
+      "A": "phase",
+      "B": "phase",
+      "C": "phase",
+      "D": "phase"
+    },
+    "episode": 6,
+    "seed": 100047,
+    "focal_player": "C"
+  },
+  {
+    "steps": 200,
+    "rewards": {
+      "A": 17.584175084175087,
+      "B": 15.0,
+      "C": -839.0755735492578,
+      "D": 21.99737141233305
+    },
+    "winner": null,
+    "terminated": false,
+    "truncated": true,
+    "total_actions": 200,
+    "illegal_actions": 177,
+    "player_actions": {
+      "A": 10.0,
+      "B": 3.0,
+      "C": 180.0,
+      "D": 7.0
+    },
+    "player_illegal_actions": {
+      "A": 3,
+      "B": 0,
+      "C": 173,
+      "D": 1
+    },
+    "phase_illegal_actions": {
+      "CHOOSE_PILE": 0,
+      "CHOOSE_CHIP": 173,
+      "CHOOSE_NEXT_PLAYER": 4,
+      "ELIMINATE_CHIP": 0
+    },
+    "duration": 0.27139879999958794,
+    "agents": {
+      "A": "Random",
+      "B": "Random",
+      "C": "DQN",
+      "D": "Random"
+    },
+    "masking_modes": {
+      "A": "phase",
+      "B": "phase",
+      "C": "phase",
+      "D": "phase"
+    },
+    "episode": 7,
+    "seed": 100048,
+    "focal_player": "C"
+  },
+  {
+    "steps": 46,
+    "rewards": {
+      "A": -10.221775288131912,
+      "B": 20.418049852037125,
+      "C": 31.0515873015873,
+      "D": 21.16184946596354
+    },
+    "winner": "C",
+    "terminated": true,
+    "truncated": false,
+    "total_actions": 46,
+    "illegal_actions": 14,
+    "player_actions": {
+      "A": 18.0,
+      "B": 12.0,
+      "C": 4.0,
+      "D": 12.0
+    },
+    "player_illegal_actions": {
+      "A": 9,
+      "B": 2,
+      "C": 0,
+      "D": 3
+    },
+    "phase_illegal_actions": {
+      "CHOOSE_PILE": 0,
+      "CHOOSE_CHIP": 0,
+      "CHOOSE_NEXT_PLAYER": 13,
+      "ELIMINATE_CHIP": 1
+    },
+    "duration": 0.007906400000138092,
+    "agents": {
+      "A": "Random",
+      "B": "Random",
+      "C": "DQN",
+      "D": "Random"
+    },
+    "masking_modes": {
+      "A": "phase",
+      "B": "phase",
+      "C": "phase",
+      "D": "phase"
+    },
+    "episode": 8,
+    "seed": 100049,
+    "focal_player": "C"
+  },
+  {
+    "steps": 200,
+    "rewards": {
+      "A": 15.0,
+      "B": -10.0,
+      "C": -866.5277777777778,
+      "D": -2.5889328063241095
+    },
+    "winner": null,
+    "terminated": false,
+    "truncated": true,
+    "total_actions": 200,
+    "illegal_actions": 186,
+    "player_actions": {
+      "A": 5.0,
+      "B": 6.0,
+      "C": 179.0,
+      "D": 10.0
+    },
+    "player_illegal_actions": {
+      "A": 1,
+      "B": 4,
+      "C": 176,
+      "D": 5
+    },
+    "phase_illegal_actions": {
+      "CHOOSE_PILE": 0,
+      "CHOOSE_CHIP": 0,
+      "CHOOSE_NEXT_PLAYER": 5,
+      "ELIMINATE_CHIP": 181
+    },
+    "duration": 0.26011800000014773,
+    "agents": {
+      "A": "Random",
+      "B": "Random",
+      "C": "DQN",
+      "D": "Random"
+    },
+    "masking_modes": {
+      "A": "phase",
+      "B": "phase",
+      "C": "phase",
+      "D": "phase"
+    },
+    "episode": 9,
+    "seed": 100050,
+    "focal_player": "C"
+  },
+  {
+    "steps": 200,
+    "rewards": {
+      "A": 32.330269711424215,
+      "B": -4.078822412155746,
+      "C": -814.6490817091454,
+      "D": 22.976190476190474
+    },
+    "winner": null,
+    "terminated": false,
+    "truncated": true,
+    "total_actions": 200,
+    "illegal_actions": 174,
+    "player_actions": {
+      "A": 8.0,
+      "B": 12.0,
+      "C": 175.0,
+      "D": 5.0
+    },
+    "player_illegal_actions": {
+      "A": 0,
+      "B": 6,
+      "C": 168,
+      "D": 0
+    },
+    "phase_illegal_actions": {
+      "CHOOSE_PILE": 0,
+      "CHOOSE_CHIP": 0,
+      "CHOOSE_NEXT_PLAYER": 6,
+      "ELIMINATE_CHIP": 168
+    },
+    "duration": 0.24796749999950407,
+    "agents": {
+      "A": "Random",
+      "B": "Random",
+      "C": "DQN",
+      "D": "Random"
+    },
+    "masking_modes": {
+      "A": "phase",
+      "B": "phase",
+      "C": "phase",
+      "D": "phase"
+    },
+    "episode": 10,
+    "seed": 100051,
+    "focal_player": "C"
+  },
+  {
+    "steps": 200,
+    "rewards": {
+      "A": 10.0,
+      "B": -0.37037037037037024,
+      "C": 0.0,
+      "D": -940.6140350877192
+    },
+    "winner": null,
+    "terminated": false,
+    "truncated": true,
+    "total_actions": 200,
+    "illegal_actions": 193,
+    "player_actions": {
+      "A": 2.0,
+      "B": 4.0,
+      "C": 0.0,
+      "D": 194.0
+    },
+    "player_illegal_actions": {
+      "A": 0,
+      "B": 2,
+      "C": 0,
+      "D": 191
+    },
+    "phase_illegal_actions": {
+      "CHOOSE_PILE": 0,
+      "CHOOSE_CHIP": 0,
+      "CHOOSE_NEXT_PLAYER": 12,
+      "ELIMINATE_CHIP": 181
+    },
+    "duration": 0.2864241999996011,
+    "agents": {
+      "A": "Random",
+      "B": "Random",
+      "C": "Random",
+      "D": "DQN"
+    },
+    "masking_modes": {
+      "A": "phase",
+      "B": "phase",
+      "C": "phase",
+      "D": "phase"
+    },
+    "episode": 1,
+    "seed": 100042,
+    "focal_player": "D"
+  },
+  {
+    "steps": 200,
+    "rewards": {
+      "A": 10.0,
+      "B": 0.0,
+      "C": 0.0,
+      "D": -960.0
+    },
+    "winner": null,
+    "terminated": false,
+    "truncated": true,
+    "total_actions": 200,
+    "illegal_actions": 195,
+    "player_actions": {
+      "A": 2.0,
+      "B": 0.0,
+      "C": 0.0,
+      "D": 198.0
+    },
+    "player_illegal_actions": {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "D": 195
+    },
+    "phase_illegal_actions": {
+      "CHOOSE_PILE": 0,
+      "CHOOSE_CHIP": 0,
+      "CHOOSE_NEXT_PLAYER": 10,
+      "ELIMINATE_CHIP": 185
+    },
+    "duration": 0.3063501999986329,
+    "agents": {
+      "A": "Random",
+      "B": "Random",
+      "C": "Random",
+      "D": "DQN"
+    },
+    "masking_modes": {
+      "A": "phase",
+      "B": "phase",
+      "C": "phase",
+      "D": "phase"
+    },
+    "episode": 2,
+    "seed": 100043,
+    "focal_player": "D"
+  },
+  {
+    "steps": 200,
+    "rewards": {
+      "A": 10.0,
+      "B": 0.0,
+      "C": 0.0,
+      "D": -960.0
+    },
+    "winner": null,
+    "terminated": false,
+    "truncated": true,
+    "total_actions": 200,
+    "illegal_actions": 195,
+    "player_actions": {
+      "A": 2.0,
+      "B": 0.0,
+      "C": 0.0,
+      "D": 198.0
+    },
+    "player_illegal_actions": {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "D": 195
+    },
+    "phase_illegal_actions": {
+      "CHOOSE_PILE": 0,
+      "CHOOSE_CHIP": 0,
+      "CHOOSE_NEXT_PLAYER": 10,
+      "ELIMINATE_CHIP": 185
+    },
+    "duration": 0.28935740000088117,
+    "agents": {
+      "A": "Random",
+      "B": "Random",
+      "C": "Random",
+      "D": "DQN"
+    },
+    "masking_modes": {
+      "A": "phase",
+      "B": "phase",
+      "C": "phase",
+      "D": "phase"
+    },
+    "episode": 3,
+    "seed": 100044,
+    "focal_player": "D"
+  },
+  {
+    "steps": 200,
+    "rewards": {
+      "A": 10.0,
+      "B": 4.901960784313726,
+      "C": 0.0,
+      "D": -945.3703703703704
+    },
+    "winner": null,
+    "terminated": false,
+    "truncated": true,
+    "total_actions": 200,
+    "illegal_actions": 193,
+    "player_actions": {
+      "A": 2.0,
+      "B": 3.0,
+      "C": 0.0,
+      "D": 195.0
+    },
+    "player_illegal_actions": {
+      "A": 0,
+      "B": 1,
+      "C": 0,
+      "D": 192
+    },
+    "phase_illegal_actions": {
+      "CHOOSE_PILE": 0,
+      "CHOOSE_CHIP": 0,
+      "CHOOSE_NEXT_PLAYER": 193,
+      "ELIMINATE_CHIP": 0
+    },
+    "duration": 0.2872672000012244,
+    "agents": {
+      "A": "Random",
+      "B": "Random",
+      "C": "Random",
+      "D": "DQN"
+    },
+    "masking_modes": {
+      "A": "phase",
+      "B": "phase",
+      "C": "phase",
+      "D": "phase"
+    },
+    "episode": 4,
+    "seed": 100045,
+    "focal_player": "D"
+  },
+  {
+    "steps": 200,
+    "rewards": {
+      "A": 28.036881419234362,
+      "B": 10.0,
+      "C": 5.0,
+      "D": -877.1965266702109
+    },
+    "winner": null,
+    "terminated": false,
+    "truncated": true,
+    "total_actions": 200,
+    "illegal_actions": 183,
+    "player_actions": {
+      "A": 6.0,
+      "B": 2.0,
+      "C": 11.0,
+      "D": 181.0
+    },
+    "player_illegal_actions": {
+      "A": 0,
+      "B": 0,
+      "C": 5,
+      "D": 178
+    },
+    "phase_illegal_actions": {
+      "CHOOSE_PILE": 0,
+      "CHOOSE_CHIP": 0,
+      "CHOOSE_NEXT_PLAYER": 0,
+      "ELIMINATE_CHIP": 183
+    },
+    "duration": 0.2636702999989211,
+    "agents": {
+      "A": "Random",
+      "B": "Random",
+      "C": "Random",
+      "D": "DQN"
+    },
+    "masking_modes": {
+      "A": "phase",
+      "B": "phase",
+      "C": "phase",
+      "D": "phase"
+    },
+    "episode": 5,
+    "seed": 100046,
+    "focal_player": "D"
+  },
+  {
+    "steps": 200,
+    "rewards": {
+      "A": 15.0,
+      "B": 0.0,
+      "C": 9.531590413943356,
+      "D": -935.6140350877192
+    },
+    "winner": null,
+    "terminated": false,
+    "truncated": true,
+    "total_actions": 200,
+    "illegal_actions": 191,
+    "player_actions": {
+      "A": 5.0,
+      "B": 0.0,
+      "C": 2.0,
+      "D": 193.0
+    },
+    "player_illegal_actions": {
+      "A": 1,
+      "B": 0,
+      "C": 0,
+      "D": 190
+    },
+    "phase_illegal_actions": {
+      "CHOOSE_PILE": 0,
+      "CHOOSE_CHIP": 0,
+      "CHOOSE_NEXT_PLAYER": 191,
+      "ELIMINATE_CHIP": 0
+    },
+    "duration": 0.27830339999854914,
+    "agents": {
+      "A": "Random",
+      "B": "Random",
+      "C": "Random",
+      "D": "DQN"
+    },
+    "masking_modes": {
+      "A": "phase",
+      "B": "phase",
+      "C": "phase",
+      "D": "phase"
+    },
+    "episode": 6,
+    "seed": 100047,
+    "focal_player": "D"
+  },
+  {
+    "steps": 200,
+    "rewards": {
+      "A": 10.0,
+      "B": 0.0,
+      "C": 10.0,
+      "D": -950.0
+    },
+    "winner": null,
+    "terminated": false,
+    "truncated": true,
+    "total_actions": 200,
+    "illegal_actions": 193,
+    "player_actions": {
+      "A": 2.0,
+      "B": 0.0,
+      "C": 2.0,
+      "D": 196.0
+    },
+    "player_illegal_actions": {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "D": 193
+    },
+    "phase_illegal_actions": {
+      "CHOOSE_PILE": 0,
+      "CHOOSE_CHIP": 0,
+      "CHOOSE_NEXT_PLAYER": 8,
+      "ELIMINATE_CHIP": 185
+    },
+    "duration": 0.2866202000004705,
+    "agents": {
+      "A": "Random",
+      "B": "Random",
+      "C": "Random",
+      "D": "DQN"
+    },
+    "masking_modes": {
+      "A": "phase",
+      "B": "phase",
+      "C": "phase",
+      "D": "phase"
+    },
+    "episode": 7,
+    "seed": 100048,
+    "focal_player": "D"
+  },
+  {
+    "steps": 200,
+    "rewards": {
+      "A": 13.787878787878789,
+      "B": -6.129785247432306,
+      "C": 10.0,
+      "D": -921.3768115942029
+    },
+    "winner": null,
+    "terminated": false,
+    "truncated": true,
+    "total_actions": 200,
+    "illegal_actions": 190,
+    "player_actions": {
+      "A": 3.0,
+      "B": 5.0,
+      "C": 2.0,
+      "D": 190.0
+    },
+    "player_illegal_actions": {
+      "A": 0,
+      "B": 3,
+      "C": 0,
+      "D": 187
+    },
+    "phase_illegal_actions": {
+      "CHOOSE_PILE": 0,
+      "CHOOSE_CHIP": 0,
+      "CHOOSE_NEXT_PLAYER": 13,
+      "ELIMINATE_CHIP": 177
+    },
+    "duration": 0.2826876999988599,
+    "agents": {
+      "A": "Random",
+      "B": "Random",
+      "C": "Random",
+      "D": "DQN"
+    },
+    "masking_modes": {
+      "A": "phase",
+      "B": "phase",
+      "C": "phase",
+      "D": "phase"
+    },
+    "episode": 8,
+    "seed": 100049,
+    "focal_player": "D"
+  },
+  {
+    "steps": 200,
+    "rewards": {
+      "A": 17.74788884939594,
+      "B": 15.293875173443285,
+      "C": 46.400910750755955,
+      "D": -717.2909209630343
+    },
+    "winner": null,
+    "terminated": false,
+    "truncated": true,
+    "total_actions": 200,
+    "illegal_actions": 156,
+    "player_actions": {
+      "A": 15.0,
+      "B": 13.0,
+      "C": 16.0,
+      "D": 156.0
+    },
+    "player_illegal_actions": {
+      "A": 4,
+      "B": 3,
+      "C": 2,
+      "D": 147
+    },
+    "phase_illegal_actions": {
+      "CHOOSE_PILE": 0,
+      "CHOOSE_CHIP": 1,
+      "CHOOSE_NEXT_PLAYER": 154,
+      "ELIMINATE_CHIP": 1
+    },
+    "duration": 0.25449119999939285,
+    "agents": {
+      "A": "Random",
+      "B": "Random",
+      "C": "Random",
+      "D": "DQN"
+    },
+    "masking_modes": {
+      "A": "phase",
+      "B": "phase",
+      "C": "phase",
+      "D": "phase"
+    },
+    "episode": 9,
+    "seed": 100050,
+    "focal_player": "D"
+  },
+  {
+    "steps": 200,
+    "rewards": {
+      "A": 8.597883597883598,
+      "B": 2.260101010101011,
+      "C": 8.23529411764706,
+      "D": -906.7948717948718
+    },
+    "winner": null,
+    "terminated": false,
+    "truncated": true,
+    "total_actions": 200,
+    "illegal_actions": 188,
+    "player_actions": {
+      "A": 6.0,
+      "B": 3.0,
+      "C": 4.0,
+      "D": 187.0
+    },
+    "player_illegal_actions": {
+      "A": 2,
+      "B": 1,
+      "C": 1,
+      "D": 184
+    },
+    "phase_illegal_actions": {
+      "CHOOSE_PILE": 0,
+      "CHOOSE_CHIP": 0,
+      "CHOOSE_NEXT_PLAYER": 188,
+      "ELIMINATE_CHIP": 0
+    },
+    "duration": 0.25951619999977993,
+    "agents": {
+      "A": "Random",
+      "B": "Random",
+      "C": "Random",
+      "D": "DQN"
+    },
+    "masking_modes": {
+      "A": "phase",
+      "B": "phase",
+      "C": "phase",
+      "D": "phase"
+    },
+    "episode": 10,
+    "seed": 100051,
+    "focal_player": "D"
+  }
+]

@@ -1,0 +1,68 @@
+{
+  "game": {
+    "episodes": 40,
+    "completed_games": 1,
+    "truncated_games": 39,
+    "completion_rate": 0.025,
+    "truncation_rate": 0.975,
+    "mean_steps": 196.15,
+    "mean_reward": -839.853881088464,
+    "std_reward": 164.8976697167913,
+    "total_actions": 7846,
+    "illegal_actions": 7239,
+    "illegal_action_rate": 0.9226357379556462,
+    "mean_duration": 0.2686106924999422
+  },
+  "players": {
+    "A": {
+      "wins": 0,
+      "win_rate": 0.0,
+      "mean_reward": -213.8797849729704,
+      "std_reward": 394.8747929245543,
+      "total_actions": 2053.0,
+      "illegal_actions": 1866,
+      "illegal_action_rate": 0.9089137847053093,
+      "reward_per_action": -4.167165805610724
+    },
+    "B": {
+      "wins": 0,
+      "win_rate": 0.0,
+      "mean_reward": -219.3326640020051,
+      "std_reward": 389.7768371008559,
+      "total_actions": 1977.0,
+      "illegal_actions": 1856,
+      "illegal_action_rate": 0.9387961557916035,
+      "reward_per_action": -4.4376866768235725
+    },
+    "C": {
+      "wins": 1,
+      "win_rate": 0.025,
+      "mean_reward": -187.76525802934393,
+      "std_reward": 365.77691602678124,
+      "total_actions": 1753.0,
+      "illegal_actions": 1620,
+      "illegal_action_rate": 0.9241300627495722,
+      "reward_per_action": -4.284432584811042
+    },
+    "D": {
+      "wins": 0,
+      "win_rate": 0.0,
+      "mean_reward": -218.87617408414457,
+      "std_reward": 401.4075044890949,
+      "total_actions": 2063.0,
+      "illegal_actions": 1897,
+      "illegal_action_rate": 0.9195346582646631,
+      "reward_per_action": -4.243842444675611
+    }
+  },
+  "focal": {
+    "games": 40,
+    "wins": 1,
+    "win_rate": 0.025,
+    "mean_reward": -868.4592444330001,
+    "std_reward": 158.00853434014405,
+    "total_actions": 7253.0,
+    "illegal_actions": 7089,
+    "illegal_action_rate": 0.9773886667585826
+  }
+}

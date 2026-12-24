@@ -69,3 +69,31 @@ def compute_phase_metrics(results):
             phase_counts[phase] = phase_counts.get(phase, 0) + count
 
     return phase_counts
+
+
+def compute_focal_metrics(results):
+    if not results:
+        raise ValueError("No results to compute focal metrics from.")
+
+    wins = 0
+    rewards = []
+    actions = 0
+    illegal_actions = 0
+
+    for result in results:
+        player = result["focal_player"]
+        wins += int(result["winner"] == player)
+        rewards.append(result["rewards"][player])
+        actions += result["player_actions"][player]
+        illegal_actions += result["player_illegal_actions"][player]
+
+    return {
+        "games": len(results),
+        "wins": wins,
+        "win_rate": wins / len(results),
+        "mean_reward": float(np.mean(rewards)),
+        "std_reward": float(np.std(rewards)),
+        "total_actions": actions,
+        "illegal_actions": illegal_actions,
+        "illegal_action_rate": (illegal_actions / max(actions, 1)),
+    }
