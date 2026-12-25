@@ -5,7 +5,9 @@ from training.trainer import get_mask
 
 
 class Evaluator:
-    def __init__(self, env, agents: dict[str, BaseAgent], masking_modes=None):
+    def __init__(
+        self, env, agents: dict[str, BaseAgent], masking_modes=None, explore=False
+    ):
         self.env = env
         self.agents = agents
 
@@ -26,6 +28,7 @@ class Evaluator:
                 raise ValueError(f"Invalid masking mode: {mode}")
 
         self.masking_modes = masking_modes
+        self.explore = explore
 
     def run_episode(self, seed=None):
         observation, _ = self.env.reset(seed=seed)
@@ -37,6 +40,11 @@ class Evaluator:
         terminated = False
         truncated = False
 
+        previous_illegal_action = None
+        repeated_illegal_actions = 0
+        current_illegal_streak = 0
+        max_illegal_streak = 0
+
         start_time = time.perf_counter()
 
         while not (terminated or truncated):
@@ -45,9 +53,24 @@ class Evaluator:
 
             action_mask = get_mask(self.env, self.masking_modes[acting_player])
 
-            action = agent.act(observation, action_mask, explore=False)
+            action = agent.act(observation, action_mask, explore=self.explore)
 
             observation, rewards, terminated, truncated, info = self.env.step(action)
+
+            if not info["is_legal"]:
+                action_key = (acting_player, action)
+
+                if action_key == previous_illegal_action:
+                    repeated_illegal_actions += 1
+
+                previous_illegal_action = action_key
+
+                current_illegal_streak += 1
+
+                max_illegal_streak = max(max_illegal_streak, current_illegal_streak)
+            else:
+                previous_illegal_action = None
+                current_illegal_streak = 0
 
             for letter, reward in rewards.items():
                 total_rewards[letter] += reward
@@ -63,12 +86,14 @@ class Evaluator:
             "truncated": truncated,
             "total_actions": self.env.total_actions,
             "illegal_actions": self.env.illegal_actions,
+            "repeated_illegal_actions": repeated_illegal_actions,
+            "max_illegal_streak": max_illegal_streak,
             "player_actions": player_actions,
             "player_illegal_actions": (self.env.player_illegal_actions.copy()),
             "phase_illegal_actions": (self.env.phase_illegal_actions.copy()),
             "duration": time.perf_counter() - start_time,
             "agents": {letter: agent.name for letter, agent in self.agents.items()},
-            "masking_modes": self.masking_modes.copy(),
+            "masking_modes": self.masking_modes.copy()
         }
 
     def evaluate(self, num_episodes: int, seed=None, log_interval=100):

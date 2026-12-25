@@ -1,0 +1,3202 @@
+[
+  {
+    "steps": 125,
+    "rewards": {
+      "A": -156.4401492696951,
+      "B": 5.429423846762558,
+      "C": 10.980353867180387,
+      "D": 22.3268746244042
+    },
+    "winner": "D",
+    "terminated": true,
+    "truncated": false,
+    "total_actions": 125,
+    "illegal_actions": 54,
+    "player_illegal_actions": {
+      "A": 41,
+      "B": 6,
+      "C": 3,
+      "D": 4
+    },
+    "phase_illegal_actions": {
+      "CHOOSE_PILE": 0,
+      "CHOOSE_CHIP": 33,
+      "CHOOSE_NEXT_PLAYER": 6,
+      "ELIMINATE_CHIP": 15
+    },
+    "eliminated_players": 3,
+    "mean_loss": 1.762551360660129,
+    "learning_updates": 9,
+    "duration": 0.29189100000075996,
+    "epsilon": 0.5,
+    "episode_index": 1
+  },
+  {
+    "steps": 101,
+    "rewards": {
+      "A": -35.34207078540732,
+      "B": -20.030361859583145,
+      "C": 12.537776263667077,
+      "D": -18.52417338052085
+    },
+    "winner": "D",
+    "terminated": true,
+    "truncated": false,
+    "total_actions": 101,
+    "illegal_actions": 41,
+    "player_illegal_actions": {
+      "A": 13,
+      "B": 10,
+      "C": 4,
+      "D": 14
+    },
+    "phase_illegal_actions": {
+      "CHOOSE_PILE": 0,
+      "CHOOSE_CHIP": 19,
+      "CHOOSE_NEXT_PLAYER": 15,
+      "ELIMINATE_CHIP": 7
+    },
+    "eliminated_players": 3,
+    "mean_loss": 1.9011377096176147,
+    "learning_updates": 11,
+    "duration": 0.27355549999992945,
+    "epsilon": 0.4975,
+    "episode_index": 2
+  },
+  {
+    "steps": 42,
+    "rewards": {
+      "A": 9.398148148148149,
+      "B": 5.031220518163581,
+      "C": 14.995434402761989,
+      "D": 18.794152086835012
+    },
+    "winner": "B",
+    "terminated": true,
+    "truncated": false,
+    "total_actions": 42,
+    "illegal_actions": 14,
+    "player_illegal_actions": {
+      "A": 3,
+      "B": 9,
+      "C": 2,
+      "D": 0
+    },
+    "phase_illegal_actions": {
+      "CHOOSE_PILE": 0,
+      "CHOOSE_CHIP": 0,
+      "CHOOSE_NEXT_PLAYER": 9,
+      "ELIMINATE_CHIP": 5
+    },
+    "eliminated_players": 3,
+    "mean_loss": 1.855790877342224,
+    "learning_updates": 5,
+    "duration": 0.127095100000588,
+    "epsilon": 0.4950125,
+    "episode_index": 3
+  },
+  {
+    "steps": 54,
+    "rewards": {
+      "A": -7.391916210631632,
+      "B": 18.31625952193328,
+      "C": -32.0655425540483,
+      "D": 23.63820509200944
+    },
+    "winner": "B",
+    "terminated": true,
+    "truncated": false,
+    "total_actions": 54,
+    "illegal_actions": 22,
+    "player_illegal_actions": {
+      "A": 6,
+      "B": 0,
+      "C": 13,
+      "D": 3
+    },
+    "phase_illegal_actions": {
+      "CHOOSE_PILE": 0,
+      "CHOOSE_CHIP": 0,
+      "CHOOSE_NEXT_PLAYER": 21,
+      "ELIMINATE_CHIP": 1
+    },
+    "eliminated_players": 3,
+    "mean_loss": 2.0849156379699707,
+    "learning_updates": 6,
+    "duration": 0.15289719999782392,
+    "epsilon": 0.4925374375,
+    "episode_index": 4
+  },
+  {
+    "steps": 131,
+    "rewards": {
+      "A": -91.64073069729456,
+      "B": -52.65902022520628,
+      "C": -23.825296429298717,
+      "D": -39.04144816591654
+    },
+    "winner": "A",
+    "terminated": true,
+    "truncated": false,
+    "total_actions": 131,
+    "illegal_actions": 68,
+    "player_illegal_actions": {
+      "A": 29,
+      "B": 13,
+      "C": 14,
+      "D": 12
+    },
+    "phase_illegal_actions": {
+      "CHOOSE_PILE": 0,
+      "CHOOSE_CHIP": 25,
+      "CHOOSE_NEXT_PLAYER": 24,
+      "ELIMINATE_CHIP": 19
+    },
+    "eliminated_players": 3,
+    "mean_loss": 1.8461950506482805,
+    "learning_updates": 14,
+    "duration": 0.3704874999966705,
+    "epsilon": 0.49007475031250003,
+    "episode_index": 5
+  },
+  {
+    "steps": 95,
+    "rewards": {
+      "A": -18.290034943247413,
+      "B": 10.207515217656747,
+      "C": -48.505627887716756,
+      "D": -26.519226977483978
+    },
+    "winner": "A",
+    "terminated": true,
+    "truncated": false,
+    "total_actions": 95,
+    "illegal_actions": 42,
+    "player_illegal_actions": {
+      "A": 14,
+      "B": 0,
+      "C": 14,
+      "D": 14
+    },
+    "phase_illegal_actions": {
+      "CHOOSE_PILE": 0,
+      "CHOOSE_CHIP": 11,
+      "CHOOSE_NEXT_PLAYER": 31,
+      "ELIMINATE_CHIP": 0
+    },
+    "eliminated_players": 3,
+    "mean_loss": 1.652117097377777,
+    "learning_updates": 10,
+    "duration": 0.25703450000219163,
+    "epsilon": 0.48762437656093754,
+    "episode_index": 6
+  },
+  {
+    "steps": 70,
+    "rewards": {
+      "A": -72.703736052364,
+      "B": 12.257019723312212,
+      "C": 8.614106519217128,
+      "D": -21.476661121284693
+    },
+    "winner": "D",
+    "terminated": true,
+    "truncated": false,
+    "total_actions": 70,
+    "illegal_actions": 34,
+    "player_illegal_actions": {
+      "A": 22,
+      "B": 1,
+      "C": 1,
+      "D": 10
+    },
+    "phase_illegal_actions": {
+      "CHOOSE_PILE": 0,
+      "CHOOSE_CHIP": 0,
+      "CHOOSE_NEXT_PLAYER": 16,
+      "ELIMINATE_CHIP": 18
+    },
+    "eliminated_players": 3,
+    "mean_loss": 1.7054762840270996,
+    "learning_updates": 7,
+    "duration": 0.1586051000012958,
+    "epsilon": 0.48518625467813287,
+    "episode_index": 7
+  },
+  {
+    "steps": 60,
+    "rewards": {
+      "A": -17.296144583542805,
+      "B": 0.04078289504077759,
+      "C": 41.599520019683006,
+      "D": 1.1387790852076582
+    },
+    "winner": "B",
+    "terminated": true,
+    "truncated": false,
+    "total_actions": 60,
+    "illegal_actions": 22,
+    "player_illegal_actions": {
+      "A": 8,
+      "B": 6,
+      "C": 1,
+      "D": 7
+    },
+    "phase_illegal_actions": {
+      "CHOOSE_PILE": 0,
+      "CHOOSE_CHIP": 0,
+      "CHOOSE_NEXT_PLAYER": 16,
+      "ELIMINATE_CHIP": 6
+    },
+    "eliminated_players": 3,
+    "mean_loss": 1.5853637059529622,
+    "learning_updates": 6,
+    "duration": 0.14862859999993816,
+    "epsilon": 0.4827603234047422,
+    "episode_index": 8
+  },
+  {
+    "steps": 48,
+    "rewards": {
+      "A": 20.134638408295697,
+      "B": 25.465704973791915,
+      "C": 17.871358586191274,
+      "D": 0.658590921748818
+    },
+    "winner": "D",
+    "terminated": true,
+    "truncated": false,
+    "total_actions": 48,
+    "illegal_actions": 14,
+    "player_illegal_actions": {
+      "A": 1,
+      "B": 4,
+      "C": 0,
+      "D": 9
+    },
+    "phase_illegal_actions": {
+      "CHOOSE_PILE": 0,
+      "CHOOSE_CHIP": 0,
+      "CHOOSE_NEXT_PLAYER": 10,
+      "ELIMINATE_CHIP": 4
+    },
+    "eliminated_players": 3,
+    "mean_loss": 1.525148630142212,
+    "learning_updates": 5,
+    "duration": 0.11588320000009844,
+    "epsilon": 0.4803465217877185,
+    "episode_index": 9
+  },
+  {
+    "steps": 51,
+    "rewards": {
+      "A": 6.767094115598174,
+      "B": -4.70346802298806,
+      "C": 14.696969110795095,
+      "D": 31.478067010279897
+    },
+    "winner": "D",
+    "terminated": true,
+    "truncated": false,
+    "total_actions": 51,
+    "illegal_actions": 16,
+    "player_illegal_actions": {
+      "A": 5,
+      "B": 6,
+      "C": 0,
+      "D": 5
+    },
+    "phase_illegal_actions": {
+      "CHOOSE_PILE": 0,
+      "CHOOSE_CHIP": 0,
+      "CHOOSE_NEXT_PLAYER": 12,
+      "ELIMINATE_CHIP": 4
+    },
+    "eliminated_players": 3,
+    "mean_loss": 1.713365097840627,
+    "learning_updates": 6,
+    "duration": 0.14298459999918123,
+    "epsilon": 0.47794478917877986,
+    "episode_index": 10
+  },
+  {
+    "steps": 74,
+    "rewards": {
+      "A": 34.79150925756767,
+      "B": 25.03935998042411,
+      "C": 11.325441268648515,
+      "D": -25.945046770010904
+    },
+    "winner": "A",
+    "terminated": true,
+    "truncated": false,
+    "total_actions": 74,
+    "illegal_actions": 21,
+    "player_illegal_actions": {
+      "A": 6,
+      "B": 0,
+      "C": 1,
+      "D": 14
+    },
+    "phase_illegal_actions": {
+      "CHOOSE_PILE": 0,
+      "CHOOSE_CHIP": 0,
+      "CHOOSE_NEXT_PLAYER": 11,
+      "ELIMINATE_CHIP": 10
+    },
+    "eliminated_players": 3,
+    "mean_loss": 1.575950637459755,
+    "learning_updates": 8,
+    "duration": 0.20112650000010035,
+    "epsilon": 0.47555506523288593,
+    "episode_index": 11
+  },
+  {
+    "steps": 56,
+    "rewards": {
+      "A": 30.41106226904775,
+      "B": 35.06455401382938,
+      "C": -46.350018532382045,
+      "D": 8.98114913981787
+    },
+    "winner": "A",
+    "terminated": true,
+    "truncated": false,
+    "total_actions": 56,
+    "illegal_actions": 21,
+    "player_illegal_actions": {
+      "A": 0,
+      "B": 0,
+      "C": 16,
+      "D": 5
+    },
+    "phase_illegal_actions": {
+      "CHOOSE_PILE": 0,
+      "CHOOSE_CHIP": 2,
+      "CHOOSE_NEXT_PLAYER": 10,
+      "ELIMINATE_CHIP": 9
+    },
+    "eliminated_players": 3,
+    "mean_loss": 1.632400910059611,
+    "learning_updates": 6,
+    "duration": 0.14065910000135773,
+    "epsilon": 0.4731772899067215,
+    "episode_index": 12
+  },
+  {
+    "steps": 63,
+    "rewards": {
+      "A": 3.9204296883895218,
+      "B": -33.65395101310824,
+      "C": -6.150172965332538,
+      "D": 20.077549538333855
+    },
+    "winner": "A",
+    "terminated": true,
+    "truncated": false,
+    "total_actions": 63,
+    "illegal_actions": 27,
+    "player_illegal_actions": {
+      "A": 6,
+      "B": 13,
+      "C": 6,
+      "D": 2
+    },
+    "phase_illegal_actions": {
+      "CHOOSE_PILE": 0,
+      "CHOOSE_CHIP": 2,
+      "CHOOSE_NEXT_PLAYER": 18,
+      "ELIMINATE_CHIP": 7
+    },
+    "eliminated_players": 3,
+    "mean_loss": 1.603196178163801,
+    "learning_updates": 7,
+    "duration": 0.16448979999768198,
+    "epsilon": 0.47081140345718786,
+    "episode_index": 13
+  },
+  {
+    "steps": 77,
+    "rewards": {
+      "A": 16.416863575494023,
+      "B": -5.6140338945999755,
+      "C": 42.67056890784501,
+      "D": -12.692733685318787
+    },
+    "winner": "C",
+    "terminated": true,
+    "truncated": false,
+    "total_actions": 77,
+    "illegal_actions": 22,
+    "player_illegal_actions": {
+      "A": 4,
+      "B": 8,
+      "C": 0,
+      "D": 10
+    },
+    "phase_illegal_actions": {
+      "CHOOSE_PILE": 0,
+      "CHOOSE_CHIP": 7,
+      "CHOOSE_NEXT_PLAYER": 14,
+      "ELIMINATE_CHIP": 1
+    },
+    "eliminated_players": 3,
+    "mean_loss": 1.4059685915708542,
+    "learning_updates": 8,
+    "duration": 0.19900369999959366,
+    "epsilon": 0.46845734643990194,
+    "episode_index": 14
+  },
+  {
+    "steps": 62,
+    "rewards": {
+      "A": -2.940854315690563,
+      "B": 30.765939436965617,
+      "C": 33.003246753246756,
+      "D": 58.58362947878848
+    },
+    "winner": "D",
+    "terminated": true,
+    "truncated": false,
+    "total_actions": 62,
+    "illegal_actions": 10,
+    "player_illegal_actions": {
+      "A": 8,
+      "B": 1,
+      "C": 0,
+      "D": 1
+    },
+    "phase_illegal_actions": {
+      "CHOOSE_PILE": 0,
+      "CHOOSE_CHIP": 1,
+      "CHOOSE_NEXT_PLAYER": 9,
+      "ELIMINATE_CHIP": 0
+    },
+    "eliminated_players": 3,
+    "mean_loss": 1.4486788511276245,
+    "learning_updates": 7,
+    "duration": 0.17861350000021048,
+    "epsilon": 0.46611505970770245,
+    "episode_index": 15
+  },
+  {
+    "steps": 51,
+    "rewards": {
+      "A": 14.293216888601819,
+      "B": 19.89611871511743,
+      "C": 32.35294117647059,
+      "D": 34.64486348997219
+    },
+    "winner": "A",
+    "terminated": true,
+    "truncated": false,
+    "total_actions": 51,
+    "illegal_actions": 10,
+    "player_illegal_actions": {
+      "A": 8,
+      "B": 2,
+      "C": 0,
+      "D": 0
+    },
+    "phase_illegal_actions": {
+      "CHOOSE_PILE": 0,
+      "CHOOSE_CHIP": 2,
+      "CHOOSE_NEXT_PLAYER": 8,
+      "ELIMINATE_CHIP": 0
+    },
+    "eliminated_players": 3,
+    "mean_loss": 1.4238677024841309,
+    "learning_updates": 6,
+    "duration": 0.15246159999878728,
+    "epsilon": 0.4637844844091639,
+    "episode_index": 16
+  },
+  {
+    "steps": 109,
+    "rewards": {
+      "A": 9.765519801765086,
+      "B": -82.52540384017774,
+      "C": -35.69980213431443,
+      "D": 3.971050897224111
+    },
+    "winner": "B",
+    "terminated": true,
+    "truncated": false,
+    "total_actions": 109,
+    "illegal_actions": 47,
+    "player_illegal_actions": {
+      "A": 3,
+      "B": 26,
+      "C": 15,
+      "D": 3
+    },
+    "phase_illegal_actions": {
+      "CHOOSE_PILE": 0,
+      "CHOOSE_CHIP": 16,
+      "CHOOSE_NEXT_PLAYER": 18,
+      "ELIMINATE_CHIP": 13
+    },
+    "eliminated_players": 3,
+    "mean_loss": 1.394655249335549,
+    "learning_updates": 11,
+    "duration": 0.3336605000004056,
+    "epsilon": 0.4614655619871181,
+    "episode_index": 17
+  },
+  {
+    "steps": 76,
+    "rewards": {
+      "A": 22.769125101517286,
+      "B": -6.728451281085404,
+      "C": -23.913829446674008,
+      "D": 33.51825238458535
+    },
+    "winner": "C",
+    "terminated": true,
+    "truncated": false,
+    "total_actions": 76,
+    "illegal_actions": 25,
+    "player_illegal_actions": {
+      "A": 0,
+      "B": 7,
+      "C": 17,
+      "D": 1
+    },
+    "phase_illegal_actions": {
+      "CHOOSE_PILE": 0,
+      "CHOOSE_CHIP": 14,
+      "CHOOSE_NEXT_PLAYER": 10,
+      "ELIMINATE_CHIP": 1
+    },
+    "eliminated_players": 3,
+    "mean_loss": 1.6060041636228561,
+    "learning_updates": 8,
+    "duration": 0.17995169999994687,
+    "epsilon": 0.4591582341771825,
+    "episode_index": 18
+  },
+  {
+    "steps": 41,
+    "rewards": {
+      "A": 34.11585365853658,
+      "B": 28.10708898944193,
+      "C": 0.9186606116430691,
+      "D": -0.7367576287721489
+    },
+    "winner": "A",
+    "terminated": true,
+    "truncated": false,
+    "total_actions": 41,
+    "illegal_actions": 13,
+    "player_illegal_actions": {
+      "A": 1,
+      "B": 1,
+      "C": 5,
+      "D": 6
+    },
+    "phase_illegal_actions": {
+      "CHOOSE_PILE": 0,
+      "CHOOSE_CHIP": 0,
+      "CHOOSE_NEXT_PLAYER": 13,
+      "ELIMINATE_CHIP": 0
+    },
+    "eliminated_players": 3,
+    "mean_loss": 1.490775728225708,
+    "learning_updates": 5,
+    "duration": 0.12395130000004428,
+    "epsilon": 0.4568624430062966,
+    "episode_index": 19
+  },
+  {
+    "steps": 34,
+    "rewards": {
+      "A": 38.53334710734136,
+      "B": 33.333333333333336,
+      "C": 21.22623291740939,
+      "D": 15.181575201375548
+    },
+    "winner": "A",
+    "terminated": true,
+    "truncated": false,
+    "total_actions": 34,
+    "illegal_actions": 5,
+    "player_illegal_actions": {
+      "A": 0,
+      "B": 1,
+      "C": 1,
+      "D": 3
+    },
+    "phase_illegal_actions": {
+      "CHOOSE_PILE": 0,
+      "CHOOSE_CHIP": 0,
+      "CHOOSE_NEXT_PLAYER": 5,
+      "ELIMINATE_CHIP": 0
+    },
+    "eliminated_players": 3,
+    "mean_loss": 1.4822533577680588,
+    "learning_updates": 4,
+    "duration": 0.09171649999916553,
+    "epsilon": 0.4545781307912651,
+    "episode_index": 20
+  },
+  {
+    "steps": 68,
+    "rewards": {
+      "A": -73.04035667846411,
+      "B": -9.69492529173238,
+      "C": -14.524375927884702,
+      "D": -5.279903014133393
+    },
+    "winner": "C",
+    "terminated": true,
+    "truncated": false,
+    "total_actions": 68,
+    "illegal_actions": 38,
+    "player_illegal_actions": {
+      "A": 18,
+      "B": 6,
+      "C": 10,
+      "D": 4
+    },
+    "phase_illegal_actions": {
+      "CHOOSE_PILE": 0,
+      "CHOOSE_CHIP": 0,
+      "CHOOSE_NEXT_PLAYER": 28,
+      "ELIMINATE_CHIP": 10
+    },
+    "eliminated_players": 3,
+    "mean_loss": 1.408107944897243,
+    "learning_updates": 7,
+    "duration": 0.213240200002474,
+    "epsilon": 0.4523052401373088,
+    "episode_index": 21
+  },
+  {
+    "steps": 54,
+    "rewards": {
+      "A": 50.736782666607226,
+      "B": 13.969552019243672,
+      "C": 21.997189996506002,
+      "D": -0.7426324704330116
+    },
+    "winner": "A",
+    "terminated": true,
+    "truncated": false,
+    "total_actions": 54,
+    "illegal_actions": 13,
+    "player_illegal_actions": {
+      "A": 0,
+      "B": 6,
+      "C": 1,
+      "D": 6
+    },
+    "phase_illegal_actions": {
+      "CHOOSE_PILE": 0,
+      "CHOOSE_CHIP": 1,
+      "CHOOSE_NEXT_PLAYER": 12,
+      "ELIMINATE_CHIP": 0
+    },
+    "eliminated_players": 3,
+    "mean_loss": 1.548970878124237,
+    "learning_updates": 6,
+    "duration": 0.1408928000018932,
+    "epsilon": 0.45004371393662224,
+    "episode_index": 22
+  },
+  {
+    "steps": 94,
+    "rewards": {
+      "A": -50.617625205877786,
+      "B": 11.739567105677654,
+      "C": 6.168885248347447,
+      "D": -27.226836929841873
+    },
+    "winner": "D",
+    "terminated": true,
+    "truncated": false,
+    "total_actions": 94,
+    "illegal_actions": 40,
+    "player_illegal_actions": {
+      "A": 14,
+      "B": 7,
+      "C": 5,
+      "D": 14
+    },
+    "phase_illegal_actions": {
+      "CHOOSE_PILE": 0,
+      "CHOOSE_CHIP": 4,
+      "CHOOSE_NEXT_PLAYER": 34,
+      "ELIMINATE_CHIP": 2
+    },
+    "eliminated_players": 3,
+    "mean_loss": 1.3961078345775604,
+    "learning_updates": 10,
+    "duration": 0.25548580000031507,
+    "epsilon": 0.44779349536693913,
+    "episode_index": 23
+  },
+  {
+    "steps": 46,
+    "rewards": {
+      "A": 25.97647403274002,
+      "B": 30.10977833894501,
+      "C": -20.01296396694878,
+      "D": 10.723799419449465
+    },
+    "winner": "B",
+    "terminated": true,
+    "truncated": false,
+    "total_actions": 46,
+    "illegal_actions": 15,
+    "player_illegal_actions": {
+      "A": 0,
+      "B": 0,
+      "C": 10,
+      "D": 5
+    },
+    "phase_illegal_actions": {
+      "CHOOSE_PILE": 0,
+      "CHOOSE_CHIP": 0,
+      "CHOOSE_NEXT_PLAYER": 10,
+      "ELIMINATE_CHIP": 5
+    },
+    "eliminated_players": 3,
+    "mean_loss": 1.6487627744674682,
+    "learning_updates": 5,
+    "duration": 0.12788689999797498,
+    "epsilon": 0.4455545278901044,
+    "episode_index": 24
+  },
+  {
+    "steps": 47,
+    "rewards": {
+      "A": 35.94147789459825,
+      "B": 21.136624429307357,
+      "C": -61.37611440894641,
+      "D": 24.33882645682306
+    },
+    "winner": "B",
+    "terminated": true,
+    "truncated": false,
+    "total_actions": 47,
+    "illegal_actions": 18,
+    "player_illegal_actions": {
+      "A": 1,
+      "B": 0,
+      "C": 17,
+      "D": 0
+    },
+    "phase_illegal_actions": {
+      "CHOOSE_PILE": 0,
+      "CHOOSE_CHIP": 0,
+      "CHOOSE_NEXT_PLAYER": 18,
+      "ELIMINATE_CHIP": 0
+    },
+    "eliminated_players": 3,
+    "mean_loss": 1.2129860162734984,
+    "learning_updates": 5,
+    "duration": 0.13024659999791766,
+    "epsilon": 0.4433267552506539,
+    "episode_index": 25
+  },
+  {
+    "steps": 103,
+    "rewards": {
+      "A": 13.581889318822013,
+      "B": -48.76853483359572,
+      "C": -56.818138467972204,
+      "D": 38.235680011995804
+    },
+    "winner": "B",
+    "terminated": true,
+    "truncated": false,
+    "total_actions": 103,
+    "illegal_actions": 41,
+    "player_illegal_actions": {
+      "A": 1,
+      "B": 21,
+      "C": 18,
+      "D": 1
+    },
+    "phase_illegal_actions": {
+      "CHOOSE_PILE": 0,
+      "CHOOSE_CHIP": 23,
+      "CHOOSE_NEXT_PLAYER": 13,
+      "ELIMINATE_CHIP": 5
+    },
+    "eliminated_players": 3,
+    "mean_loss": 1.5862670486623591,
+    "learning_updates": 11,
+    "duration": 0.27619530000083614,
+    "epsilon": 0.44111012147440065,
+    "episode_index": 26
+  },
+  {
+    "steps": 55,
+    "rewards": {
+      "A": 26.423028459032516,
+      "B": 1.509969843303176,
+      "C": 2.7208410014635973,
+      "D": 49.54410056859842
+    },
+    "winner": "C",
+    "terminated": true,
+    "truncated": false,
+    "total_actions": 55,
+    "illegal_actions": 14,
+    "player_illegal_actions": {
+      "A": 0,
+      "B": 4,
+      "C": 10,
+      "D": 0
+    },
+    "phase_illegal_actions": {
+      "CHOOSE_PILE": 0,
+      "CHOOSE_CHIP": 0,
+      "CHOOSE_NEXT_PLAYER": 9,
+      "ELIMINATE_CHIP": 5
+    },
+    "eliminated_players": 3,
+    "mean_loss": 1.4457146922747295,
+    "learning_updates": 6,
+    "duration": 0.15579860000070767,
+    "epsilon": 0.43890457086702866,
+    "episode_index": 27
+  },
+  {
+    "steps": 79,
+    "rewards": {
+      "A": 34.16783380018674,
+      "B": -79.8517344102984,
+      "C": 21.666318491610113,
+      "D": 20.054397279875527
+    },
+    "winner": "A",
+    "terminated": true,
+    "truncated": false,
+    "total_actions": 79,
+    "illegal_actions": 31,
+    "player_illegal_actions": {
+      "A": 0,
+      "B": 27,
+      "C": 3,
+      "D": 1
+    },
+    "phase_illegal_actions": {
+      "CHOOSE_PILE": 0,
+      "CHOOSE_CHIP": 3,
+      "CHOOSE_NEXT_PLAYER": 28,
+      "ELIMINATE_CHIP": 0
+    },
+    "eliminated_players": 3,
+    "mean_loss": 1.3505848571658134,
+    "learning_updates": 8,
+    "duration": 0.2124456999990798,
+    "epsilon": 0.43671004801269353,
+    "episode_index": 28
+  },
+  {
+    "steps": 49,
+    "rewards": {
+      "A": 19.13258197740956,
+      "B": 26.793272864701436,
+      "C": 26.120712525661645,
+      "D": 16.306137118800866
+    },
+    "winner": "B",
+    "terminated": true,
+    "truncated": false,
+    "total_actions": 49,
+    "illegal_actions": 9,
+    "player_illegal_actions": {
+      "A": 1,
+      "B": 0,
+      "C": 0,
+      "D": 8
+    },
+    "phase_illegal_actions": {
+      "CHOOSE_PILE": 0,
+      "CHOOSE_CHIP": 0,
+      "CHOOSE_NEXT_PLAYER": 9,
+      "ELIMINATE_CHIP": 0
+    },
+    "eliminated_players": 3,
+    "mean_loss": 1.4967236518859863,
+    "learning_updates": 5,
+    "duration": 0.12895960000241757,
+    "epsilon": 0.4345264977726301,
+    "episode_index": 29
+  },
+  {
+    "steps": 95,
+    "rewards": {
+      "A": -20.639946165448723,
+      "B": -21.055150207143818,
+      "C": -6.926691595001575,
+      "D": 6.6177397257252055
+    },
+    "winner": "A",
+    "terminated": true,
+    "truncated": false,
+    "total_actions": 95,
+    "illegal_actions": 37,
+    "player_illegal_actions": {
+      "A": 12,
+      "B": 7,
+      "C": 11,
+      "D": 7
+    },
+    "phase_illegal_actions": {
+      "CHOOSE_PILE": 0,
+      "CHOOSE_CHIP": 11,
+      "CHOOSE_NEXT_PLAYER": 9,
+      "ELIMINATE_CHIP": 17
+    },
+    "eliminated_players": 3,
+    "mean_loss": 1.2781281471252441,
+    "learning_updates": 10,
+    "duration": 0.24784249999720487,
+    "epsilon": 0.4323538652837669,
+    "episode_index": 30
+  },
+  {
+    "steps": 80,
+    "rewards": {
+      "A": 28.54411461554319,
+      "B": -8.038787462190353,
+      "C": 11.870321899251504,
+      "D": -76.64910897934348
+    },
+    "winner": "B",
+    "terminated": true,
+    "truncated": false,
+    "total_actions": 80,
+    "illegal_actions": 36,
+    "player_illegal_actions": {
+      "A": 0,
+      "B": 8,
+      "C": 3,
+      "D": 25
+    },
+    "phase_illegal_actions": {
+      "CHOOSE_PILE": 0,
+      "CHOOSE_CHIP": 30,
+      "CHOOSE_NEXT_PLAYER": 6,
+      "ELIMINATE_CHIP": 0
+    },
+    "eliminated_players": 3,
+    "mean_loss": 1.2665357291698456,
+    "learning_updates": 8,
+    "duration": 0.22223060000033001,
+    "epsilon": 0.4301920959573481,
+    "episode_index": 31
+  },
+  {
+    "steps": 54,
+    "rewards": {
+      "A": 29.47708852589954,
+      "B": 19.351205339000916,
+      "C": 24.416976339227375,
+      "D": 16.46469578698505
+    },
+    "winner": "C",
+    "terminated": true,
+    "truncated": false,
+    "total_actions": 54,
+    "illegal_actions": 12,
+    "player_illegal_actions": {
+      "A": 0,
+      "B": 0,
+      "C": 5,
+      "D": 7
+    },
+    "phase_illegal_actions": {
+      "CHOOSE_PILE": 0,
+      "CHOOSE_CHIP": 0,
+      "CHOOSE_NEXT_PLAYER": 4,
+      "ELIMINATE_CHIP": 8
+    },
+    "eliminated_players": 3,
+    "mean_loss": 1.3234006464481354,
+    "learning_updates": 6,
+    "duration": 0.14069759999983944,
+    "epsilon": 0.42804113547756134,
+    "episode_index": 32
+  },
+  {
+    "steps": 62,
+    "rewards": {
+      "A": -85.64428756176123,
+      "B": 24.842314118629908,
+      "C": 25.312339989759344,
+      "D": 50.744400527009226
+    },
+    "winner": "D",
+    "terminated": true,
+    "truncated": false,
+    "total_actions": 62,
+    "illegal_actions": 26,
+    "player_illegal_actions": {
+      "A": 25,
+      "B": 0,
+      "C": 1,
+      "D": 0
+    },
+    "phase_illegal_actions": {
+      "CHOOSE_PILE": 0,
+      "CHOOSE_CHIP": 9,
+      "CHOOSE_NEXT_PLAYER": 7,
+      "ELIMINATE_CHIP": 10
+    },
+    "eliminated_players": 3,
+    "mean_loss": 1.2880015202930994,
+    "learning_updates": 7,
+    "duration": 0.1842557999989367,
+    "epsilon": 0.4259009298001735,
+    "episode_index": 33
+  },
+  {
+    "steps": 56,
+    "rewards": {
+      "A": 14.454924860704459,
+      "B": 18.075716259703537,
+      "C": 19.262295408075087,
+      "D": 8.05576419251565
+    },
+    "winner": "D",
+    "terminated": true,
+    "truncated": false,
+    "total_actions": 56,
+    "illegal_actions": 15,
+    "player_illegal_actions": {
+      "A": 3,
+      "B": 0,
+      "C": 1,
+      "D": 11
+    },
+    "phase_illegal_actions": {
+      "CHOOSE_PILE": 0,
+      "CHOOSE_CHIP": 0,
+      "CHOOSE_NEXT_PLAYER": 4,
+      "ELIMINATE_CHIP": 11
+    },
+    "eliminated_players": 3,
+    "mean_loss": 1.3275845646858215,
+    "learning_updates": 6,
+    "duration": 0.15026279999801773,
+    "epsilon": 0.42377142515117266,
+    "episode_index": 34
+  },
+  {
+    "steps": 89,
+    "rewards": {
+      "A": 12.625736164032567,
+      "B": -72.66142724321307,
+      "C": 8.199633903968271,
+      "D": 26.270360118814754
+    },
+    "winner": "A",
+    "terminated": true,
+    "truncated": false,
+    "total_actions": 89,
+    "illegal_actions": 36,
+    "player_illegal_actions": {
+      "A": 6,
+      "B": 21,
+      "C": 7,
+      "D": 2
+    },
+    "phase_illegal_actions": {
+      "CHOOSE_PILE": 0,
+      "CHOOSE_CHIP": 8,
+      "CHOOSE_NEXT_PLAYER": 13,
+      "ELIMINATE_CHIP": 15
+    },
+    "eliminated_players": 3,
+    "mean_loss": 1.4006488853030734,
+    "learning_updates": 9,
+    "duration": 0.244140899998456,
+    "epsilon": 0.4216525680254168,
+    "episode_index": 35
+  },
+  {
+    "steps": 78,
+    "rewards": {
+      "A": 5.266383559066488,
+      "B": 18.984179042318576,
+      "C": 20.319022582954474,
+      "D": -81.35635852783655
+    },
+    "winner": "C",
+    "terminated": true,
+    "truncated": false,
+    "total_actions": 78,
+    "illegal_actions": 35,
+    "player_illegal_actions": {
+      "A": 4,
+      "B": 0,
+      "C": 8,
+      "D": 23
+    },
+    "phase_illegal_actions": {
+      "CHOOSE_PILE": 0,
+      "CHOOSE_CHIP": 0,
+      "CHOOSE_NEXT_PLAYER": 17,
+      "ELIMINATE_CHIP": 18
+    },
+    "eliminated_players": 3,
+    "mean_loss": 1.2238277271389961,
+    "learning_updates": 8,
+    "duration": 0.2304225999978371,
+    "epsilon": 0.4195443051852897,
+    "episode_index": 36
+  },
+  {
+    "steps": 59,
+    "rewards": {
+      "A": 28.903028902433054,
+      "B": 14.414511458540543,
+      "C": 25.25080991992757,
+      "D": 48.408771995075355
+    },
+    "winner": "D",
+    "terminated": true,
+    "truncated": false,
+    "total_actions": 59,
+    "illegal_actions": 10,
+    "player_illegal_actions": {
+      "A": 0,
+      "B": 5,
+      "C": 2,
+      "D": 3
+    },
+    "phase_illegal_actions": {
+      "CHOOSE_PILE": 0,
+      "CHOOSE_CHIP": 0,
+      "CHOOSE_NEXT_PLAYER": 9,
+      "ELIMINATE_CHIP": 1
+    },
+    "eliminated_players": 3,
+    "mean_loss": 1.4781548380851746,
+    "learning_updates": 6,
+    "duration": 0.1630771000018285,
+    "epsilon": 0.4174465836593632,
+    "episode_index": 37
+  },
+  {
+    "steps": 36,
+    "rewards": {
+      "A": 26.474577786897633,
+      "B": 27.224829819938517,
+      "C": 39.18430335097002,
+      "D": 40.16171701655573
+    },
+    "winner": "D",
+    "terminated": true,
+    "truncated": false,
+    "total_actions": 36,
+    "illegal_actions": 3,
+    "player_illegal_actions": {
+      "A": 0,
+      "B": 0,
+      "C": 3,
+      "D": 0
+    },
+    "phase_illegal_actions": {
+      "CHOOSE_PILE": 0,
+      "CHOOSE_CHIP": 0,
+      "CHOOSE_NEXT_PLAYER": 2,
+      "ELIMINATE_CHIP": 1
+    },
+    "eliminated_players": 3,
+    "mean_loss": 1.249544844031334,
+    "learning_updates": 4,
+    "duration": 0.09895049999977346,
+    "epsilon": 0.4153593507410664,
+    "episode_index": 38
+  },
+  {
+    "steps": 61,
+    "rewards": {
+      "A": -45.491178256366304,
+      "B": 6.339638622247318,
+      "C": 41.96684452498406,
+      "D": 0.21537243286469598
+    },
+    "winner": "C",
+    "terminated": true,
+    "truncated": false,
+    "total_actions": 61,
+    "illegal_actions": 28,
+    "player_illegal_actions": {
+      "A": 14,
+      "B": 5,
+      "C": 1,
+      "D": 8
+    },
+    "phase_illegal_actions": {
+      "CHOOSE_PILE": 0,
+      "CHOOSE_CHIP": 0,
+      "CHOOSE_NEXT_PLAYER": 20,
+      "ELIMINATE_CHIP": 8
+    },
+    "eliminated_players": 3,
+    "mean_loss": 1.2035772119249617,
+    "learning_updates": 7,
+    "duration": 0.16694509999797447,
+    "epsilon": 0.4132825539873611,
+    "episode_index": 39
+  },
+  {
+    "steps": 87,
+    "rewards": {
+      "A": -24.775573586313996,
+      "B": 24.22322444797866,
+      "C": -5.120706506444196,
+      "D": 8.945136835224645
+    },
+    "winner": "B",
+    "terminated": true,
+    "truncated": false,
+    "total_actions": 87,
+    "illegal_actions": 29,
+    "player_illegal_actions": {
+      "A": 9,
+      "B": 4,
+      "C": 7,
+      "D": 9
+    },
+    "phase_illegal_actions": {
+      "CHOOSE_PILE": 0,
+      "CHOOSE_CHIP": 3,
+      "CHOOSE_NEXT_PLAYER": 13,
+      "ELIMINATE_CHIP": 13
+    },
+    "eliminated_players": 3,
+    "mean_loss": 1.406095306078593,
+    "learning_updates": 9,
+    "duration": 0.21819440000035684,
+    "epsilon": 0.4112161412174243,
+    "episode_index": 40
+  },
+  {
+    "steps": 72,
+    "rewards": {
+      "A": -13.371955267209803,
+      "B": 4.793815529158417,
+      "C": -35.59183126478523,
+      "D": 5.682550798097017
+    },
+    "winner": "D",
+    "terminated": true,
+    "truncated": false,
+    "total_actions": 72,
+    "illegal_actions": 33,
+    "player_illegal_actions": {
+      "A": 10,
+      "B": 5,
+      "C": 13,
+      "D": 5
+    },
+    "phase_illegal_actions": {
+      "CHOOSE_PILE": 0,
+      "CHOOSE_CHIP": 0,
+      "CHOOSE_NEXT_PLAYER": 21,
+      "ELIMINATE_CHIP": 12
+    },
+    "eliminated_players": 3,
+    "mean_loss": 1.1811579167842865,
+    "learning_updates": 8,
+    "duration": 0.20953849999932572,
+    "epsilon": 0.40916006051133713,
+    "episode_index": 41
+  },
+  {
+    "steps": 76,
+    "rewards": {
+      "A": 9.34556306617235,
+      "B": 16.211496301725177,
+      "C": 0.28550155712380954,
+      "D": -73.51779820077257
+    },
+    "winner": "D",
+    "terminated": true,
+    "truncated": false,
+    "total_actions": 76,
+    "illegal_actions": 34,
+    "player_illegal_actions": {
+      "A": 1,
+      "B": 0,
+      "C": 7,
+      "D": 26
+    },
+    "phase_illegal_actions": {
+      "CHOOSE_PILE": 0,
+      "CHOOSE_CHIP": 0,
+      "CHOOSE_NEXT_PLAYER": 34,
+      "ELIMINATE_CHIP": 0
+    },
+    "eliminated_players": 3,
+    "mean_loss": 1.3701216280460358,
+    "learning_updates": 8,
+    "duration": 0.19992110000021057,
+    "epsilon": 0.40711426020878044,
+    "episode_index": 42
+  },
+  {
+    "steps": 62,
+    "rewards": {
+      "A": 19.812788568649026,
+      "B": 1.3574256192009846,
+      "C": -34.461483916256384,
+      "D": 46.0345518678852
+    },
+    "winner": "D",
+    "terminated": true,
+    "truncated": false,
+    "total_actions": 62,
+    "illegal_actions": 24,
+    "player_illegal_actions": {
+      "A": 1,
+      "B": 5,
+      "C": 18,
+      "D": 0
+    },
+    "phase_illegal_actions": {
+      "CHOOSE_PILE": 0,
+      "CHOOSE_CHIP": 0,
+      "CHOOSE_NEXT_PLAYER": 7,
+      "ELIMINATE_CHIP": 17
+    },
+    "eliminated_players": 3,
+    "mean_loss": 1.2678766420909338,
+    "learning_updates": 7,
+    "duration": 0.16737219999777153,
+    "epsilon": 0.4050786889077365,
+    "episode_index": 43
+  },
+  {
+    "steps": 114,
+    "rewards": {
+      "A": -116.68319242952147,
+      "B": -76.06820985209524,
+      "C": 45.61251416248426,
+      "D": 33.008431598103755
+    },
+    "winner": "D",
+    "terminated": true,
+    "truncated": false,
+    "total_actions": 114,
+    "illegal_actions": 53,
+    "player_illegal_actions": {
+      "A": 31,
+      "B": 21,
+      "C": 0,
+      "D": 1
+    },
+    "phase_illegal_actions": {
+      "CHOOSE_PILE": 0,
+      "CHOOSE_CHIP": 6,
+      "CHOOSE_NEXT_PLAYER": 29,
+      "ELIMINATE_CHIP": 18
+    },
+    "eliminated_players": 3,
+    "mean_loss": 1.1872614622116089,
+    "learning_updates": 12,
+    "duration": 0.33832389999952284,
+    "epsilon": 0.40305329546319785,
+    "episode_index": 44
+  },
+  {
+    "steps": 43,
+    "rewards": {
+      "A": -5.674484447303918,
+      "B": 29.304946393762187,
+      "C": 54.03962924529041,
+      "D": 16.48920094353531
+    },
+    "winner": "C",
+    "terminated": true,
+    "truncated": false,
+    "total_actions": 43,
+    "illegal_actions": 9,
+    "player_illegal_actions": {
+      "A": 8,
+      "B": 0,
+      "C": 0,
+      "D": 1
+    },
+    "phase_illegal_actions": {
+      "CHOOSE_PILE": 0,
+      "CHOOSE_CHIP": 0,
+      "CHOOSE_NEXT_PLAYER": 2,
+      "ELIMINATE_CHIP": 7
+    },
+    "eliminated_players": 3,
+    "mean_loss": 1.2855247020721436,
+    "learning_updates": 5,
+    "duration": 0.13865590000204975,
+    "epsilon": 0.40103802898588187,
+    "episode_index": 45
+  },
+  {
+    "steps": 82,
+    "rewards": {
+      "A": -54.26186698316767,
+      "B": 41.32013291692992,
+      "C": 30.515735785192895,
+      "D": -18.44080645188889
+    },
+    "winner": "C",
+    "terminated": true,
+    "truncated": false,
+    "total_actions": 82,
+    "illegal_actions": 29,
+    "player_illegal_actions": {
+      "A": 17,
+      "B": 0,
+      "C": 0,
+      "D": 12
+    },
+    "phase_illegal_actions": {
+      "CHOOSE_PILE": 0,
+      "CHOOSE_CHIP": 27,
+      "CHOOSE_NEXT_PLAYER": 2,
+      "ELIMINATE_CHIP": 0
+    },
+    "eliminated_players": 3,
+    "mean_loss": 1.1858809259202745,
+    "learning_updates": 9,
+    "duration": 0.23387969999748748,
+    "epsilon": 0.3990328388409525,
+    "episode_index": 46
+  },
+  {
+    "steps": 88,
+    "rewards": {
+      "A": 7.37156184470192,
+      "B": 4.508101798509963,
+      "C": 28.526578586471757,
+      "D": -100.39599024649533
+    },
+    "winner": "C",
+    "terminated": true,
+    "truncated": false,
+    "total_actions": 88,
+    "illegal_actions": 39,
+    "player_illegal_actions": {
+      "A": 2,
+      "B": 7,
+      "C": 1,
+      "D": 29
+    },
+    "phase_illegal_actions": {
+      "CHOOSE_PILE": 0,
+      "CHOOSE_CHIP": 6,
+      "CHOOSE_NEXT_PLAYER": 14,
+      "ELIMINATE_CHIP": 19
+    },
+    "eliminated_players": 3,
+    "mean_loss": 1.3906464907858107,
+    "learning_updates": 9,
+    "duration": 0.21176719999857596,
+    "epsilon": 0.3970376746467477,
+    "episode_index": 47
+  },
+  {
+    "steps": 82,
+    "rewards": {
+      "A": 11.210257088952776,
+      "B": -34.963237034911685,
+      "C": -8.07096307787409,
+      "D": 23.014993481095175
+    },
+    "winner": "B",
+    "terminated": true,
+    "truncated": false,
+    "total_actions": 82,
+    "illegal_actions": 32,
+    "player_illegal_actions": {
+      "A": 0,
+      "B": 17,
+      "C": 14,
+      "D": 1
+    },
+    "phase_illegal_actions": {
+      "CHOOSE_PILE": 0,
+      "CHOOSE_CHIP": 0,
+      "CHOOSE_NEXT_PLAYER": 1,
+      "ELIMINATE_CHIP": 31
+    },
+    "eliminated_players": 3,
+    "mean_loss": 1.3222324848175049,
+    "learning_updates": 9,
+    "duration": 0.24043600000004517,
+    "epsilon": 0.39505248627351397,
+    "episode_index": 48
+  },
+  {
+    "steps": 96,
+    "rewards": {
+      "A": 23.242000162199602,
+      "B": -124.9082655449252,
+      "C": 21.711591740521346,
+      "D": -6.363450628756558
+    },
+    "winner": "A",
+    "terminated": true,
+    "truncated": false,
+    "total_actions": 96,
+    "illegal_actions": 45,
+    "player_illegal_actions": {
+      "A": 0,
+      "B": 32,
+      "C": 1,
+      "D": 12
+    },
+    "phase_illegal_actions": {
+      "CHOOSE_PILE": 0,
+      "CHOOSE_CHIP": 2,
+      "CHOOSE_NEXT_PLAYER": 17,
+      "ELIMINATE_CHIP": 26
+    },
+    "eliminated_players": 3,
+    "mean_loss": 1.34906964302063,
+    "learning_updates": 10,
+    "duration": 0.24495150000075228,
+    "epsilon": 0.3930772238421464,
+    "episode_index": 49
+  },
+  {
+    "steps": 59,
+    "rewards": {
+      "A": 19.953689580470808,
+      "B": 26.71685340802988,
+      "C": 21.105915290272968,
+      "D": -3.1527715579439723
+    },
+    "winner": "C",
+    "terminated": true,
+    "truncated": false,
+    "total_actions": 59,
+    "illegal_actions": 15,
+    "player_illegal_actions": {
+      "A": 0,
+      "B": 0,
+      "C": 5,
+      "D": 10
+    },
+    "phase_illegal_actions": {
+      "CHOOSE_PILE": 0,
+      "CHOOSE_CHIP": 0,
+      "CHOOSE_NEXT_PLAYER": 13,
+      "ELIMINATE_CHIP": 2
+    },
+    "eliminated_players": 3,
+    "mean_loss": 1.2394449710845947,
+    "learning_updates": 6,
+    "duration": 0.1582151000002341,
+    "epsilon": 0.3911118377229357,
+    "episode_index": 50
+  },
+  {
+    "steps": 56,
+    "rewards": {
+      "A": 13.611788127603887,
+      "B": 8.604419625292081,
+      "C": 26.794750446066235,
+      "D": 34.73990305341995
+    },
+    "winner": "C",
+    "terminated": true,
+    "truncated": false,
+    "total_actions": 56,
+    "illegal_actions": 12,
+    "player_illegal_actions": {
+      "A": 0,
+      "B": 7,
+      "C": 5,
+      "D": 0
+    },
+    "phase_illegal_actions": {
+      "CHOOSE_PILE": 0,
+      "CHOOSE_CHIP": 5,
+      "CHOOSE_NEXT_PLAYER": 7,
+      "ELIMINATE_CHIP": 0
+    },
+    "eliminated_players": 3,
+    "mean_loss": 1.3535124858220418,
+    "learning_updates": 6,
+    "duration": 0.1581079999996291,
+    "epsilon": 0.389156278534321,
+    "episode_index": 51
+  },
+  {
+    "steps": 57,
+    "rewards": {
+      "A": -25.757787467461903,
+      "B": 7.488835560779534,
+      "C": 17.01213524130191,
+      "D": 20.936665116566047
+    },
+    "winner": "A",
+    "terminated": true,
+    "truncated": false,
+    "total_actions": 57,
+    "illegal_actions": 21,
+    "player_illegal_actions": {
+      "A": 12,
+      "B": 2,
+      "C": 5,
+      "D": 2
+    },
+    "phase_illegal_actions": {
+      "CHOOSE_PILE": 0,
+      "CHOOSE_CHIP": 0,
+      "CHOOSE_NEXT_PLAYER": 20,
+      "ELIMINATE_CHIP": 1
+    },
+    "eliminated_players": 3,
+    "mean_loss": 1.0995135009288788,
+    "learning_updates": 6,
+    "duration": 0.13727080000171554,
+    "epsilon": 0.3872104971416494,
+    "episode_index": 52
+  },
+  {
+    "steps": 93,
+    "rewards": {
+      "A": 36.130590128526386,
+      "B": -36.57608839884682,
+      "C": -38.49490679212042,
+      "D": -29.633705173514063
+    },
+    "winner": "A",
+    "terminated": true,
+    "truncated": false,
+    "total_actions": 93,
+    "illegal_actions": 41,
+    "player_illegal_actions": {
+      "A": 0,
+      "B": 13,
+      "C": 13,
+      "D": 15
+    },
+    "phase_illegal_actions": {
+      "CHOOSE_PILE": 0,
+      "CHOOSE_CHIP": 0,
+      "CHOOSE_NEXT_PLAYER": 30,
+      "ELIMINATE_CHIP": 11
+    },
+    "eliminated_players": 3,
+    "mean_loss": 1.2280095934867858,
+    "learning_updates": 10,
+    "duration": 0.25186939999912283,
+    "epsilon": 0.38527444465594113,
+    "episode_index": 53
+  },
+  {
+    "steps": 87,
+    "rewards": {
+      "A": 15.387144549418212,
+      "B": -2.628884797840044,
+      "C": -11.47817486095777,
+      "D": 26.879850819966183
+    },
+    "winner": "C",
+    "terminated": true,
+    "truncated": false,
+    "total_actions": 87,
+    "illegal_actions": 27,
+    "player_illegal_actions": {
+      "A": 9,
+      "B": 7,
+      "C": 11,
+      "D": 0
+    },
+    "phase_illegal_actions": {
+      "CHOOSE_PILE": 0,
+      "CHOOSE_CHIP": 1,
+      "CHOOSE_NEXT_PLAYER": 10,
+      "ELIMINATE_CHIP": 16
+    },
+    "eliminated_players": 3,
+    "mean_loss": 1.3139008747206793,
+    "learning_updates": 9,
+    "duration": 0.22865460000321036,
+    "epsilon": 0.38334807243266145,
+    "episode_index": 54
+  },
+  {
+    "steps": 79,
+    "rewards": {
+      "A": 9.132776973228223,
+      "B": -2.3108059291369827,
+      "C": -60.33729801128567,
+      "D": 25.461469246132516
+    },
+    "winner": "C",
+    "terminated": true,
+    "truncated": false,
+    "total_actions": 79,
+    "illegal_actions": 31,
+    "player_illegal_actions": {
+      "A": 0,
+      "B": 7,
+      "C": 22,
+      "D": 2
+    },
+    "phase_illegal_actions": {
+      "CHOOSE_PILE": 0,
+      "CHOOSE_CHIP": 12,
+      "CHOOSE_NEXT_PLAYER": 11,
+      "ELIMINATE_CHIP": 8
+    },
+    "eliminated_players": 3,
+    "mean_loss": 1.1850102916359901,
+    "learning_updates": 8,
+    "duration": 0.21384440000110772,
+    "epsilon": 0.3814313320704981,
+    "episode_index": 55
+  },
+  {
+    "steps": 55,
+    "rewards": {
+      "A": 30.40867629102923,
+      "B": 9.060845646524113,
+      "C": 6.9779448946115625,
+      "D": 20.323968132892617
+    },
+    "winner": "C",
+    "terminated": true,
+    "truncated": false,
+    "total_actions": 55,
+    "illegal_actions": 14,
+    "player_illegal_actions": {
+      "A": 0,
+      "B": 4,
+      "C": 9,
+      "D": 1
+    },
+    "phase_illegal_actions": {
+      "CHOOSE_PILE": 0,
+      "CHOOSE_CHIP": 3,
+      "CHOOSE_NEXT_PLAYER": 11,
+      "ELIMINATE_CHIP": 0
+    },
+    "eliminated_players": 3,
+    "mean_loss": 1.444413959980011,
+    "learning_updates": 6,
+    "duration": 0.1709143000007316,
+    "epsilon": 0.3795241754101456,
+    "episode_index": 56
+  },
+  {
+    "steps": 80,
+    "rewards": {
+      "A": 26.096491228070175,
+      "B": 25.002638752320934,
+      "C": -99.12468559960504,
+      "D": 32.25494435053259
+    },
+    "winner": "A",
+    "terminated": true,
+    "truncated": false,
+    "total_actions": 80,
+    "illegal_actions": 31,
+    "player_illegal_actions": {
+      "A": 0,
+      "B": 0,
+      "C": 30,
+      "D": 1
+    },
+    "phase_illegal_actions": {
+      "CHOOSE_PILE": 0,
+      "CHOOSE_CHIP": 26,
+      "CHOOSE_NEXT_PLAYER": 1,
+      "ELIMINATE_CHIP": 4
+    },
+    "eliminated_players": 3,
+    "mean_loss": 1.2517795413732529,
+    "learning_updates": 8,
+    "duration": 0.23253249999834225,
+    "epsilon": 0.37762655453309485,
+    "episode_index": 57
+  },
+  {
+    "steps": 37,
+    "rewards": {
+      "A": 32.29242979242979,
+      "B": 33.10165361342898,
+      "C": 32.59000997116447,
+      "D": 28.01552220669868
+    },
+    "winner": "A",
+    "terminated": true,
+    "truncated": false,
+    "total_actions": 37,
+    "illegal_actions": 4,
+    "player_illegal_actions": {
+      "A": 1,
+      "B": 0,
+      "C": 2,
+      "D": 1
+    },
+    "phase_illegal_actions": {
+      "CHOOSE_PILE": 0,
+      "CHOOSE_CHIP": 0,
+      "CHOOSE_NEXT_PLAYER": 2,
+      "ELIMINATE_CHIP": 2
+    },
+    "eliminated_players": 3,
+    "mean_loss": 1.359859585762024,
+    "learning_updates": 4,
+    "duration": 0.09251330000188318,
+    "epsilon": 0.3757384217604294,
+    "episode_index": 58
+  },
+  {
+    "steps": 52,
+    "rewards": {
+      "A": 11.998618690257974,
+      "B": 0.008650896255938179,
+      "C": -29.29570871125339,
+      "D": 28.383950318790745
+    },
+    "winner": "C",
+    "terminated": true,
+    "truncated": false,
+    "total_actions": 52,
+    "illegal_actions": 21,
+    "player_illegal_actions": {
+      "A": 0,
+      "B": 4,
+      "C": 15,
+      "D": 2
+    },
+    "phase_illegal_actions": {
+      "CHOOSE_PILE": 0,
+      "CHOOSE_CHIP": 0,
+      "CHOOSE_NEXT_PLAYER": 21,
+      "ELIMINATE_CHIP": 0
+    },
+    "eliminated_players": 3,
+    "mean_loss": 1.2953905562559764,
+    "learning_updates": 6,
+    "duration": 0.15166110000063782,
+    "epsilon": 0.3738597296516272,
+    "episode_index": 59
+  },
+  {
+    "steps": 105,
+    "rewards": {
+      "A": 16.75630824212535,
+      "B": 33.9753371138526,
+      "C": -44.150686092295906,
+      "D": -29.76911482238312
+    },
+    "winner": "A",
+    "terminated": true,
+    "truncated": false,
+    "total_actions": 105,
+    "illegal_actions": 37,
+    "player_illegal_actions": {
+      "A": 6,
+      "B": 0,
+      "C": 16,
+      "D": 15
+    },
+    "phase_illegal_actions": {
+      "CHOOSE_PILE": 0,
+      "CHOOSE_CHIP": 14,
+      "CHOOSE_NEXT_PLAYER": 23,
+      "ELIMINATE_CHIP": 0
+    },
+    "eliminated_players": 3,
+    "mean_loss": 1.3120377172123303,
+    "learning_updates": 11,
+    "duration": 0.2752509999991162,
+    "epsilon": 0.3719904310033691,
+    "episode_index": 60
+  },
+  {
+    "steps": 42,
+    "rewards": {
+      "A": 25.100943439392957,
+      "B": 31.077956731815046,
+      "C": 1.8087121212121229,
+      "D": 30.317460317460316
+    },
+    "winner": "D",
+    "terminated": true,
+    "truncated": false,
+    "total_actions": 42,
+    "illegal_actions": 10,
+    "player_illegal_actions": {
+      "A": 0,
+      "B": 2,
+      "C": 7,
+      "D": 1
+    },
+    "phase_illegal_actions": {
+      "CHOOSE_PILE": 0,
+      "CHOOSE_CHIP": 0,
+      "CHOOSE_NEXT_PLAYER": 10,
+      "ELIMINATE_CHIP": 0
+    },
+    "eliminated_players": 3,
+    "mean_loss": 1.4247195839881897,
+    "learning_updates": 5,
+    "duration": 0.1325701999994635,
+    "epsilon": 0.37013047884835226,
+    "episode_index": 61
+  },
+  {
+    "steps": 145,
+    "rewards": {
+      "A": -137.48377511026015,
+      "B": -200.7936577118733,
+      "C": 24.908424729759236,
+      "D": 56.08998370475913
+    },
+    "winner": "B",
+    "terminated": true,
+    "truncated": false,
+    "total_actions": 145,
+    "illegal_actions": 84,
+    "player_illegal_actions": {
+      "A": 32,
+      "B": 51,
+      "C": 0,
+      "D": 1
+    },
+    "phase_illegal_actions": {
+      "CHOOSE_PILE": 0,
+      "CHOOSE_CHIP": 22,
+      "CHOOSE_NEXT_PLAYER": 30,
+      "ELIMINATE_CHIP": 32
+    },
+    "eliminated_players": 3,
+    "mean_loss": 1.2772951563199362,
+    "learning_updates": 15,
+    "duration": 0.3702823999992688,
+    "epsilon": 0.3682798264541105,
+    "episode_index": 62
+  },
+  {
+    "steps": 61,
+    "rewards": {
+      "A": 0.9881086970576225,
+      "B": 30.649275033072463,
+      "C": 31.4676277014871,
+      "D": 11.080481866561106
+    },
+    "winner": "B",
+    "terminated": true,
+    "truncated": false,
+    "total_actions": 61,
+    "illegal_actions": 15,
+    "player_illegal_actions": {
+      "A": 5,
+      "B": 0,
+      "C": 1,
+      "D": 9
+    },
+    "phase_illegal_actions": {
+      "CHOOSE_PILE": 0,
+      "CHOOSE_CHIP": 7,
+      "CHOOSE_NEXT_PLAYER": 3,
+      "ELIMINATE_CHIP": 5
+    },
+    "eliminated_players": 3,
+    "mean_loss": 1.3216829810823714,
+    "learning_updates": 7,
+    "duration": 0.18092880000040168,
+    "epsilon": 0.36643842732183995,
+    "episode_index": 63
+  },
+  {
+    "steps": 73,
+    "rewards": {
+      "A": 20.962185962185963,
+      "B": 34.001415508885955,
+      "C": -143.31374603787205,
+      "D": 31.593088624338623
+    },
+    "winner": "B",
+    "terminated": true,
+    "truncated": false,
+    "total_actions": 73,
+    "illegal_actions": 38,
+    "player_illegal_actions": {
+      "A": 0,
+      "B": 1,
+      "C": 37,
+      "D": 0
+    },
+    "phase_illegal_actions": {
+      "CHOOSE_PILE": 0,
+      "CHOOSE_CHIP": 0,
+      "CHOOSE_NEXT_PLAYER": 4,
+      "ELIMINATE_CHIP": 34
+    },
+    "eliminated_players": 3,
+    "mean_loss": 1.1345133185386658,
+    "learning_updates": 8,
+    "duration": 0.201126199997816,
+    "epsilon": 0.3646062351852308,
+    "episode_index": 64
+  },
+  {
+    "steps": 48,
+    "rewards": {
+      "A": 24.658364658364658,
+      "B": 21.19099636337266,
+      "C": -55.400751209574736,
+      "D": 23.65267141103978
+    },
+    "winner": "A",
+    "terminated": true,
+    "truncated": false,
+    "total_actions": 48,
+    "illegal_actions": 19,
+    "player_illegal_actions": {
+      "A": 1,
+      "B": 0,
+      "C": 18,
+      "D": 0
+    },
+    "phase_illegal_actions": {
+      "CHOOSE_PILE": 0,
+      "CHOOSE_CHIP": 0,
+      "CHOOSE_NEXT_PLAYER": 11,
+      "ELIMINATE_CHIP": 8
+    },
+    "eliminated_players": 3,
+    "mean_loss": 1.2472540140151978,
+    "learning_updates": 5,
+    "duration": 0.14176429999861284,
+    "epsilon": 0.36278320400930464,
+    "episode_index": 65
+  },
+  {
+    "steps": 75,
+    "rewards": {
+      "A": 17.68350262479421,
+      "B": -19.1558607145205,
+      "C": 25.85815231642341,
+      "D": 23.43240093240093
+    },
+    "winner": "C",
+    "terminated": true,
+    "truncated": false,
+    "total_actions": 75,
+    "illegal_actions": 20,
+    "player_illegal_actions": {
+      "A": 0,
+      "B": 12,
+      "C": 5,
+      "D": 3
+    },
+    "phase_illegal_actions": {
+      "CHOOSE_PILE": 0,
+      "CHOOSE_CHIP": 9,
+      "CHOOSE_NEXT_PLAYER": 9,
+      "ELIMINATE_CHIP": 2
+    },
+    "eliminated_players": 3,
+    "mean_loss": 1.4422527104616165,
+    "learning_updates": 8,
+    "duration": 0.21869760000117822,
+    "epsilon": 0.3609692879892581,
+    "episode_index": 66
+  },
+  {
+    "steps": 82,
+    "rewards": {
+      "A": 35.025307898620625,
+      "B": 12.639676452349928,
+      "C": 2.428482064609809,
+      "D": -105.94896533449881
+    },
+    "winner": "A",
+    "terminated": true,
+    "truncated": false,
+    "total_actions": 82,
+    "illegal_actions": 39,
+    "player_illegal_actions": {
+      "A": 0,
+      "B": 0,
+      "C": 10,
+      "D": 29
+    },
+    "phase_illegal_actions": {
+      "CHOOSE_PILE": 0,
+      "CHOOSE_CHIP": 0,
+      "CHOOSE_NEXT_PLAYER": 33,
+      "ELIMINATE_CHIP": 6
+    },
+    "eliminated_players": 3,
+    "mean_loss": 1.241250667307112,
+    "learning_updates": 9,
+    "duration": 0.23655829999916023,
+    "epsilon": 0.3591644415493118,
+    "episode_index": 67
+  },
+  {
+    "steps": 49,
+    "rewards": {
+      "A": 14.380775416713544,
+      "B": 30.142147841423206,
+      "C": 38.91941391941392,
+      "D": 25.524910373414436
+    },
+    "winner": "A",
+    "terminated": true,
+    "truncated": false,
+    "total_actions": 49,
+    "illegal_actions": 9,
+    "player_illegal_actions": {
+      "A": 6,
+      "B": 1,
+      "C": 0,
+      "D": 2
+    },
+    "phase_illegal_actions": {
+      "CHOOSE_PILE": 0,
+      "CHOOSE_CHIP": 6,
+      "CHOOSE_NEXT_PLAYER": 1,
+      "ELIMINATE_CHIP": 2
+    },
+    "eliminated_players": 3,
+    "mean_loss": 1.2001929879188538,
+    "learning_updates": 5,
+    "duration": 0.125833900001453,
+    "epsilon": 0.3573686193415653,
+    "episode_index": 68
+  },
+  {
+    "steps": 54,
+    "rewards": {
+      "A": 31.568642509134985,
+      "B": 35.40401022875048,
+      "C": -29.825575570159724,
+      "D": 27.516420361247945
+    },
+    "winner": "D",
+    "terminated": true,
+    "truncated": false,
+    "total_actions": 54,
+    "illegal_actions": 16,
+    "player_illegal_actions": {
+      "A": 3,
+      "B": 1,
+      "C": 12,
+      "D": 0
+    },
+    "phase_illegal_actions": {
+      "CHOOSE_PILE": 0,
+      "CHOOSE_CHIP": 1,
+      "CHOOSE_NEXT_PLAYER": 14,
+      "ELIMINATE_CHIP": 1
+    },
+    "eliminated_players": 3,
+    "mean_loss": 1.5066216389338176,
+    "learning_updates": 6,
+    "duration": 0.1369924999999057,
+    "epsilon": 0.35558177624485743,
+    "episode_index": 69
+  },
+  {
+    "steps": 200,
+    "rewards": {
+      "A": -209.41981587450354,
+      "B": 25.749997309350007,
+      "C": -205.80218359603276,
+      "D": -208.60823975407308
+    },
+    "winner": null,
+    "terminated": false,
+    "truncated": true,
+    "total_actions": 200,
+    "illegal_actions": 143,
+    "player_illegal_actions": {
+      "A": 46,
+      "B": 0,
+      "C": 47,
+      "D": 50
+    },
+    "phase_illegal_actions": {
+      "CHOOSE_PILE": 0,
+      "CHOOSE_CHIP": 14,
+      "CHOOSE_NEXT_PLAYER": 23,
+      "ELIMINATE_CHIP": 106
+    },
+    "eliminated_players": 1,
+    "mean_loss": 1.262436392903328,
+    "learning_updates": 20,
+    "duration": 0.5072145999984059,
+    "epsilon": 0.3538038673636331,
+    "episode_index": 70
+  },
+  {
+    "steps": 66,
+    "rewards": {
+      "A": 38.71935489548464,
+      "B": -13.850034350057431,
+      "C": 27.238273993700133,
+      "D": 49.4129958368339
+    },
+    "winner": "A",
+    "terminated": true,
+    "truncated": false,
+    "total_actions": 66,
+    "illegal_actions": 14,
+    "player_illegal_actions": {
+      "A": 0,
+      "B": 10,
+      "C": 3,
+      "D": 1
+    },
+    "phase_illegal_actions": {
+      "CHOOSE_PILE": 0,
+      "CHOOSE_CHIP": 0,
+      "CHOOSE_NEXT_PLAYER": 1,
+      "ELIMINATE_CHIP": 13
+    },
+    "eliminated_players": 3,
+    "mean_loss": 1.4122168506894792,
+    "learning_updates": 7,
+    "duration": 0.1842787000023236,
+    "epsilon": 0.35203484802681495,
+    "episode_index": 71
+  },
+  {
+    "steps": 76,
+    "rewards": {
+      "A": 24.0317539256444,
+      "B": -81.7792892015727,
+      "C": 19.394834832865776,
+      "D": -21.877829222464545
+    },
+    "winner": "A",
+    "terminated": true,
+    "truncated": false,
+    "total_actions": 76,
+    "illegal_actions": 34,
+    "player_illegal_actions": {
+      "A": 0,
+      "B": 24,
+      "C": 1,
+      "D": 9
+    },
+    "phase_illegal_actions": {
+      "CHOOSE_PILE": 0,
+      "CHOOSE_CHIP": 0,
+      "CHOOSE_NEXT_PLAYER": 12,
+      "ELIMINATE_CHIP": 22
+    },
+    "eliminated_players": 3,
+    "mean_loss": 1.3038217201828957,
+    "learning_updates": 8,
+    "duration": 0.21094360000279266,
+    "epsilon": 0.35027467378668087,
+    "episode_index": 72
+  },
+  {
+    "steps": 105,
+    "rewards": {
+      "A": -34.09429994635259,
+      "B": -26.00422278698656,
+      "C": 29.332733202090967,
+      "D": 17.105628672297247
+    },
+    "winner": "D",
+    "terminated": true,
+    "truncated": false,
+    "total_actions": 105,
+    "illegal_actions": 36,
+    "player_illegal_actions": {
+      "A": 13,
+      "B": 13,
+      "C": 0,
+      "D": 10
+    },
+    "phase_illegal_actions": {
+      "CHOOSE_PILE": 0,
+      "CHOOSE_CHIP": 5,
+      "CHOOSE_NEXT_PLAYER": 8,
+      "ELIMINATE_CHIP": 23
+    },
+    "eliminated_players": 3,
+    "mean_loss": 1.226503469727256,
+    "learning_updates": 11,
+    "duration": 0.298418499998661,
+    "epsilon": 0.3485233004177475,
+    "episode_index": 73
+  },
+  {
+    "steps": 109,
+    "rewards": {
+      "A": -102.67336456883912,
+      "B": 38.56962051861654,
+      "C": 17.67715673114947,
+      "D": -53.780962894654934
+    },
+    "winner": "B",
+    "terminated": true,
+    "truncated": false,
+    "total_actions": 109,
+    "illegal_actions": 50,
+    "player_illegal_actions": {
+      "A": 27,
+      "B": 1,
+      "C": 1,
+      "D": 21
+    },
+    "phase_illegal_actions": {
+      "CHOOSE_PILE": 0,
+      "CHOOSE_CHIP": 24,
+      "CHOOSE_NEXT_PLAYER": 7,
+      "ELIMINATE_CHIP": 19
+    },
+    "eliminated_players": 3,
+    "mean_loss": 1.3947784142060713,
+    "learning_updates": 11,
+    "duration": 0.3060469000010926,
+    "epsilon": 0.34678068391565875,
+    "episode_index": 74
+  },
+  {
+    "steps": 116,
+    "rewards": {
+      "A": -32.61076994601574,
+      "B": 20.463646529497648,
+      "C": 20.338225938881312,
+      "D": -81.03567042097805
+    },
+    "winner": "D",
+    "terminated": true,
+    "truncated": false,
+    "total_actions": 116,
+    "illegal_actions": 49,
+    "player_illegal_actions": {
+      "A": 16,
+      "B": 0,
+      "C": 7,
+      "D": 26
+    },
+    "phase_illegal_actions": {
+      "CHOOSE_PILE": 0,
+      "CHOOSE_CHIP": 14,
+      "CHOOSE_NEXT_PLAYER": 35,
+      "ELIMINATE_CHIP": 0
+    },
+    "eliminated_players": 3,
+    "mean_loss": 1.239104891816775,
+    "learning_updates": 12,
+    "duration": 0.33400260000053095,
+    "epsilon": 0.34504678049608045,
+    "episode_index": 75
+  },
+  {
+    "steps": 121,
+    "rewards": {
+      "A": 11.054923664317338,
+      "B": -80.33234618997432,
+      "C": -81.85565054638741,
+      "D": 24.48116721138215
+    },
+    "winner": "C",
+    "terminated": true,
+    "truncated": false,
+    "total_actions": 121,
+    "illegal_actions": 53,
+    "player_illegal_actions": {
+      "A": 3,
+      "B": 25,
+      "C": 25,
+      "D": 0
+    },
+    "phase_illegal_actions": {
+      "CHOOSE_PILE": 0,
+      "CHOOSE_CHIP": 3,
+      "CHOOSE_NEXT_PLAYER": 4,
+      "ELIMINATE_CHIP": 46
+    },
+    "eliminated_players": 3,
+    "mean_loss": 1.162443147255824,
+    "learning_updates": 13,
+    "duration": 0.353607799999736,
+    "epsilon": 0.34332154659360004,
+    "episode_index": 76
+  },
+  {
+    "steps": 107,
+    "rewards": {
+      "A": 18.573465860959228,
+      "B": -135.54023239200063,
+      "C": 56.16868608863412,
+      "D": 35.991426873779815
+    },
+    "winner": "C",
+    "terminated": true,
+    "truncated": false,
+    "total_actions": 107,
+    "illegal_actions": 40,
+    "player_illegal_actions": {
+      "A": 2,
+      "B": 33,
+      "C": 4,
+      "D": 1
+    },
+    "phase_illegal_actions": {
+      "CHOOSE_PILE": 0,
+      "CHOOSE_CHIP": 5,
+      "CHOOSE_NEXT_PLAYER": 29,
+      "ELIMINATE_CHIP": 6
+    },
+    "eliminated_players": 3,
+    "mean_loss": 1.2093746662139893,
+    "learning_updates": 11,
+    "duration": 0.30173849999846425,
+    "epsilon": 0.34160493886063203,
+    "episode_index": 77
+  },
+  {
+    "steps": 83,
+    "rewards": {
+      "A": -102.16401977134569,
+      "B": 16.04754802772424,
+      "C": 10.857207348403053,
+      "D": -21.98433986630029
+    },
+    "winner": "D",
+    "terminated": true,
+    "truncated": false,
+    "total_actions": 83,
+    "illegal_actions": 41,
+    "player_illegal_actions": {
+      "A": 26,
+      "B": 1,
+      "C": 2,
+      "D": 12
+    },
+    "phase_illegal_actions": {
+      "CHOOSE_PILE": 0,
+      "CHOOSE_CHIP": 2,
+      "CHOOSE_NEXT_PLAYER": 39,
+      "ELIMINATE_CHIP": 0
+    },
+    "eliminated_players": 3,
+    "mean_loss": 1.368297192785475,
+    "learning_updates": 9,
+    "duration": 0.23428740000235848,
+    "epsilon": 0.3398969141663289,
+    "episode_index": 78
+  },
+  {
+    "steps": 46,
+    "rewards": {
+      "A": 25.036136344275878,
+      "B": 19.14472762727293,
+      "C": 29.232804232804234,
+      "D": 32.71665745993549
+    },
+    "winner": "C",
+    "terminated": true,
+    "truncated": false,
+    "total_actions": 46,
+    "illegal_actions": 8,
+    "player_illegal_actions": {
+      "A": 1,
+      "B": 5,
+      "C": 0,
+      "D": 2
+    },
+    "phase_illegal_actions": {
+      "CHOOSE_PILE": 0,
+      "CHOOSE_CHIP": 4,
+      "CHOOSE_NEXT_PLAYER": 4,
+      "ELIMINATE_CHIP": 0
+    },
+    "eliminated_players": 3,
+    "mean_loss": 1.5546454191207886,
+    "learning_updates": 5,
+    "duration": 0.12839299999905052,
+    "epsilon": 0.33819742959549726,
+    "episode_index": 79
+  },
+  {
+    "steps": 23,
+    "rewards": {
+      "A": 33.96825396825397,
+      "B": 28.78787878787879,
+      "C": 23.009153318077804,
+      "D": 28.796296296296298
+    },
+    "winner": "A",
+    "terminated": true,
+    "truncated": false,
+    "total_actions": 23,
+    "illegal_actions": 1,
+    "player_illegal_actions": {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "D": 1
+    },
+    "phase_illegal_actions": {
+      "CHOOSE_PILE": 0,
+      "CHOOSE_CHIP": 0,
+      "CHOOSE_NEXT_PLAYER": 1,
+      "ELIMINATE_CHIP": 0
+    },
+    "eliminated_players": 3,
+    "mean_loss": 1.1624906063079834,
+    "learning_updates": 3,
+    "duration": 0.07965250000052038,
+    "epsilon": 0.33650644244751976,
+    "episode_index": 80
+  },
+  {
+    "steps": 68,
+    "rewards": {
+      "A": 8.534568071026584,
+      "B": -39.535720271014384,
+      "C": 13.419809549377655,
+      "D": -29.640859011165638
+    },
+    "winner": "A",
+    "terminated": true,
+    "truncated": false,
+    "total_actions": 68,
+    "illegal_actions": 34,
+    "player_illegal_actions": {
+      "A": 3,
+      "B": 13,
+      "C": 1,
+      "D": 17
+    },
+    "phase_illegal_actions": {
+      "CHOOSE_PILE": 0,
+      "CHOOSE_CHIP": 0,
+      "CHOOSE_NEXT_PLAYER": 17,
+      "ELIMINATE_CHIP": 17
+    },
+    "eliminated_players": 3,
+    "mean_loss": 1.209309152194432,
+    "learning_updates": 7,
+    "duration": 0.1898261000023922,
+    "epsilon": 0.3348239102352822,
+    "episode_index": 81
+  },
+  {
+    "steps": 32,
+    "rewards": {
+      "A": 27.54542512943051,
+      "B": 31.393698893698897,
+      "C": 22.464281523206008,
+      "D": -19.92288869570817
+    },
+    "winner": "B",
+    "terminated": true,
+    "truncated": false,
+    "total_actions": 32,
+    "illegal_actions": 9,
+    "player_illegal_actions": {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "D": 9
+    },
+    "phase_illegal_actions": {
+      "CHOOSE_PILE": 0,
+      "CHOOSE_CHIP": 0,
+      "CHOOSE_NEXT_PLAYER": 9,
+      "ELIMINATE_CHIP": 0
+    },
+    "eliminated_players": 3,
+    "mean_loss": 1.3234949111938477,
+    "learning_updates": 4,
+    "duration": 0.10074660000100266,
+    "epsilon": 0.3331497906841058,
+    "episode_index": 82
+  },
+  {
+    "steps": 69,
+    "rewards": {
+      "A": 7.987645248501162,
+      "B": -1.299385829999582,
+      "C": 10.15854176391819,
+      "D": 0.15178017052080284
+    },
+    "winner": "C",
+    "terminated": true,
+    "truncated": false,
+    "total_actions": 69,
+    "illegal_actions": 23,
+    "player_illegal_actions": {
+      "A": 2,
+      "B": 7,
+      "C": 4,
+      "D": 10
+    },
+    "phase_illegal_actions": {
+      "CHOOSE_PILE": 0,
+      "CHOOSE_CHIP": 0,
+      "CHOOSE_NEXT_PLAYER": 13,
+      "ELIMINATE_CHIP": 10
+    },
+    "eliminated_players": 3,
+    "mean_loss": 1.3011663556098938,
+    "learning_updates": 7,
+    "duration": 0.18460229999982403,
+    "epsilon": 0.33148404173068524,
+    "episode_index": 83
+  },
+  {
+    "steps": 37,
+    "rewards": {
+      "A": 36.83558558558559,
+      "B": 38.06265267049581,
+      "C": 23.903655810983402,
+      "D": 59.60287514899129
+    },
+    "winner": "A",
+    "terminated": true,
+    "truncated": false,
+    "total_actions": 37,
+    "illegal_actions": 0,
+    "player_illegal_actions": {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "D": 0
+    },
+    "phase_illegal_actions": {
+      "CHOOSE_PILE": 0,
+      "CHOOSE_CHIP": 0,
+      "CHOOSE_NEXT_PLAYER": 0,
+      "ELIMINATE_CHIP": 0
+    },
+    "eliminated_players": 3,
+    "mean_loss": 1.0463105589151382,
+    "learning_updates": 4,
+    "duration": 0.10688009999648784,
+    "epsilon": 0.3298266215220318,
+    "episode_index": 84
+  },
+  {
+    "steps": 81,
+    "rewards": {
+      "A": 14.06086624402774,
+      "B": -49.19809824759897,
+      "C": -45.47965959205455,
+      "D": 21.078113770909297
+    },
+    "winner": "C",
+    "terminated": true,
+    "truncated": false,
+    "total_actions": 81,
+    "illegal_actions": 35,
+    "player_illegal_actions": {
+      "A": 0,
+      "B": 15,
+      "C": 19,
+      "D": 1
+    },
+    "phase_illegal_actions": {
+      "CHOOSE_PILE": 0,
+      "CHOOSE_CHIP": 16,
+      "CHOOSE_NEXT_PLAYER": 4,
+      "ELIMINATE_CHIP": 15
+    },
+    "eliminated_players": 3,
+    "mean_loss": 1.223363995552063,
+    "learning_updates": 9,
+    "duration": 0.24634750000041095,
+    "epsilon": 0.3281774884144216,
+    "episode_index": 85
+  },
+  {
+    "steps": 36,
+    "rewards": {
+      "A": -19.090279390613095,
+      "B": 29.82094226579521,
+      "C": 25.158730158730158,
+      "D": 32.07824721240614
+    },
+    "winner": "B",
+    "terminated": true,
+    "truncated": false,
+    "total_actions": 36,
+    "illegal_actions": 10,
+    "player_illegal_actions": {
+      "A": 10,
+      "B": 0,
+      "C": 0,
+      "D": 0
+    },
+    "phase_illegal_actions": {
+      "CHOOSE_PILE": 0,
+      "CHOOSE_CHIP": 0,
+      "CHOOSE_NEXT_PLAYER": 10,
+      "ELIMINATE_CHIP": 0
+    },
+    "eliminated_players": 3,
+    "mean_loss": 1.0090155601501465,
+    "learning_updates": 4,
+    "duration": 0.117024199997104,
+    "epsilon": 0.3265366009723495,
+    "episode_index": 86
+  },
+  {
+    "steps": 40,
+    "rewards": {
+      "A": -7.390350877192983,
+      "B": 17.898532519675896,
+      "C": 28.313744763020132,
+      "D": 36.163977963669616
+    },
+    "winner": "A",
+    "terminated": true,
+    "truncated": false,
+    "total_actions": 40,
+    "illegal_actions": 10,
+    "player_illegal_actions": {
+      "A": 8,
+      "B": 0,
+      "C": 2,
+      "D": 0
+    },
+    "phase_illegal_actions": {
+      "CHOOSE_PILE": 0,
+      "CHOOSE_CHIP": 0,
+      "CHOOSE_NEXT_PLAYER": 10,
+      "ELIMINATE_CHIP": 0
+    },
+    "eliminated_players": 3,
+    "mean_loss": 1.3213438987731934,
+    "learning_updates": 4,
+    "duration": 0.11163590000069235,
+    "epsilon": 0.32490391796748774,
+    "episode_index": 87
+  },
+  {
+    "steps": 97,
+    "rewards": {
+      "A": -135.1132649640533,
+      "B": -10.793907116091127,
+      "C": 35.40318599529126,
+      "D": -8.015076248459556
+    },
+    "winner": "A",
+    "terminated": true,
+    "truncated": false,
+    "total_actions": 97,
+    "illegal_actions": 47,
+    "player_illegal_actions": {
+      "A": 36,
+      "B": 4,
+      "C": 0,
+      "D": 7
+    },
+    "phase_illegal_actions": {
+      "CHOOSE_PILE": 0,
+      "CHOOSE_CHIP": 0,
+      "CHOOSE_NEXT_PLAYER": 11,
+      "ELIMINATE_CHIP": 36
+    },
+    "eliminated_players": 3,
+    "mean_loss": 1.2857290267944337,
+    "learning_updates": 10,
+    "duration": 0.2883144999977958,
+    "epsilon": 0.3232793983776503,
+    "episode_index": 88
+  },
+  {
+    "steps": 48,
+    "rewards": {
+      "A": 35.107582999723775,
+      "B": -0.759522388379015,
+      "C": 39.59423208970311,
+      "D": -5.773809523809524
+    },
+    "winner": "A",
+    "terminated": true,
+    "truncated": false,
+    "total_actions": 48,
+    "illegal_actions": 13,
+    "player_illegal_actions": {
+      "A": 0,
+      "B": 6,
+      "C": 0,
+      "D": 7
+    },
+    "phase_illegal_actions": {
+      "CHOOSE_PILE": 0,
+      "CHOOSE_CHIP": 0,
+      "CHOOSE_NEXT_PLAYER": 13,
+      "ELIMINATE_CHIP": 0
+    },
+    "eliminated_players": 3,
+    "mean_loss": 1.3289377570152283,
+    "learning_updates": 5,
+    "duration": 0.1328696000018681,
+    "epsilon": 0.32166300138576204,
+    "episode_index": 89
+  },
+  {
+    "steps": 87,
+    "rewards": {
+      "A": -22.695967561179373,
+      "B": 35.54416258363627,
+      "C": -77.71663633316142,
+      "D": 57.17536803590354
+    },
+    "winner": "D",
+    "terminated": true,
+    "truncated": false,
+    "total_actions": 87,
+    "illegal_actions": 34,
+    "player_illegal_actions": {
+      "A": 10,
+      "B": 0,
+      "C": 24,
+      "D": 0
+    },
+    "phase_illegal_actions": {
+      "CHOOSE_PILE": 0,
+      "CHOOSE_CHIP": 4,
+      "CHOOSE_NEXT_PLAYER": 30,
+      "ELIMINATE_CHIP": 0
+    },
+    "eliminated_players": 3,
+    "mean_loss": 1.2218190564049616,
+    "learning_updates": 9,
+    "duration": 0.22316740000314894,
+    "epsilon": 0.3200546863788332,
+    "episode_index": 90
+  },
+  {
+    "steps": 152,
+    "rewards": {
+      "A": -124.10253154452099,
+      "B": -102.28803667376987,
+      "C": -15.204010718027545,
+      "D": 28.88206745392736
+    },
+    "winner": "B",
+    "terminated": true,
+    "truncated": false,
+    "total_actions": 152,
+    "illegal_actions": 75,
+    "player_illegal_actions": {
+      "A": 34,
+      "B": 29,
+      "C": 12,
+      "D": 0
+    },
+    "phase_illegal_actions": {
+      "CHOOSE_PILE": 0,
+      "CHOOSE_CHIP": 29,
+      "CHOOSE_NEXT_PLAYER": 41,
+      "ELIMINATE_CHIP": 5
+    },
+    "eliminated_players": 3,
+    "mean_loss": 1.2872955352067947,
+    "learning_updates": 16,
+    "duration": 0.4255226999994193,
+    "epsilon": 0.31845441294693905,
+    "episode_index": 91
+  },
+  {
+    "steps": 69,
+    "rewards": {
+      "A": 46.22898548113663,
+      "B": 7.487876527721437,
+      "C": 26.51006602779203,
+      "D": 3.438522442829254
+    },
+    "winner": "A",
+    "terminated": true,
+    "truncated": false,
+    "total_actions": 69,
+    "illegal_actions": 13,
+    "player_illegal_actions": {
+      "A": 0,
+      "B": 5,
+      "C": 0,
+      "D": 8
+    },
+    "phase_illegal_actions": {
+      "CHOOSE_PILE": 0,
+      "CHOOSE_CHIP": 1,
+      "CHOOSE_NEXT_PLAYER": 1,
+      "ELIMINATE_CHIP": 11
+    },
+    "eliminated_players": 3,
+    "mean_loss": 1.0950858422688075,
+    "learning_updates": 7,
+    "duration": 0.18253719999847817,
+    "epsilon": 0.3168621408822043,
+    "episode_index": 92
+  },
+  {
+    "steps": 43,
+    "rewards": {
+      "A": 28.99515260033553,
+      "B": -34.707703686198315,
+      "C": 19.58905249201961,
+      "D": 42.42174062607499
+    },
+    "winner": "A",
+    "terminated": true,
+    "truncated": false,
+    "total_actions": 43,
+    "illegal_actions": 13,
+    "player_illegal_actions": {
+      "A": 0,
+      "B": 12,
+      "C": 0,
+      "D": 1
+    },
+    "phase_illegal_actions": {
+      "CHOOSE_PILE": 0,
+      "CHOOSE_CHIP": 0,
+      "CHOOSE_NEXT_PLAYER": 13,
+      "ELIMINATE_CHIP": 0
+    },
+    "eliminated_players": 3,
+    "mean_loss": 1.492576813697815,
+    "learning_updates": 5,
+    "duration": 0.14183129999946686,
+    "epsilon": 0.3152778301777933,
+    "episode_index": 93
+  },
+  {
+    "steps": 179,
+    "rewards": {
+      "A": -86.08000504530577,
+      "B": -185.45797701604084,
+      "C": -152.37198232947458,
+      "D": 5.951231729815615
+    },
+    "winner": "C",
+    "terminated": true,
+    "truncated": false,
+    "total_actions": 179,
+    "illegal_actions": 107,
+    "player_illegal_actions": {
+      "A": 20,
+      "B": 44,
+      "C": 40,
+      "D": 3
+    },
+    "phase_illegal_actions": {
+      "CHOOSE_PILE": 0,
+      "CHOOSE_CHIP": 40,
+      "CHOOSE_NEXT_PLAYER": 38,
+      "ELIMINATE_CHIP": 29
+    },
+    "eliminated_players": 3,
+    "mean_loss": 1.1183899574809604,
+    "learning_updates": 18,
+    "duration": 0.5139954999976908,
+    "epsilon": 0.31370144102690434,
+    "episode_index": 94
+  },
+  {
+    "steps": 170,
+    "rewards": {
+      "A": -64.70214645208254,
+      "B": -188.79563125617312,
+      "C": 27.06976770651803,
+      "D": -56.27973133789107
+    },
+    "winner": "B",
+    "terminated": true,
+    "truncated": false,
+    "total_actions": 170,
+    "illegal_actions": 85,
+    "player_illegal_actions": {
+      "A": 18,
+      "B": 51,
+      "C": 0,
+      "D": 16
+    },
+    "phase_illegal_actions": {
+      "CHOOSE_PILE": 0,
+      "CHOOSE_CHIP": 51,
+      "CHOOSE_NEXT_PLAYER": 16,
+      "ELIMINATE_CHIP": 18
+    },
+    "eliminated_players": 3,
+    "mean_loss": 1.21201275026097,
+    "learning_updates": 17,
+    "duration": 0.4644871999989846,
+    "epsilon": 0.3121329338217698,
+    "episode_index": 95
+  },
+  {
+    "steps": 36,
+    "rewards": {
+      "A": 33.78812636165577,
+      "B": 26.00414078674948,
+      "C": -0.30136530136530215,
+      "D": 44.655325181640976
+    },
+    "winner": "D",
+    "terminated": true,
+    "truncated": false,
+    "total_actions": 36,
+    "illegal_actions": 7,
+    "player_illegal_actions": {
+      "A": 0,
+      "B": 0,
+      "C": 7,
+      "D": 0
+    },
+    "phase_illegal_actions": {
+      "CHOOSE_PILE": 0,
+      "CHOOSE_CHIP": 0,
+      "CHOOSE_NEXT_PLAYER": 7,
+      "ELIMINATE_CHIP": 0
+    },
+    "eliminated_players": 3,
+    "mean_loss": 1.3207024335861206,
+    "learning_updates": 4,
+    "duration": 0.10706710000158637,
+    "epsilon": 0.31057226915266095,
+    "episode_index": 96
+  },
+  {
+    "steps": 52,
+    "rewards": {
+      "A": -45.947696767084864,
+      "B": 29.127816627816628,
+      "C": 42.28291316526611,
+      "D": 24.443999373943125
+    },
+    "winner": "C",
+    "terminated": true,
+    "truncated": false,
+    "total_actions": 52,
+    "illegal_actions": 18,
+    "player_illegal_actions": {
+      "A": 18,
+      "B": 0,
+      "C": 0,
+      "D": 0
+    },
+    "phase_illegal_actions": {
+      "CHOOSE_PILE": 0,
+      "CHOOSE_CHIP": 0,
+      "CHOOSE_NEXT_PLAYER": 12,
+      "ELIMINATE_CHIP": 6
+    },
+    "eliminated_players": 3,
+    "mean_loss": 1.282354215780894,
+    "learning_updates": 6,
+    "duration": 0.14560769999661716,
+    "epsilon": 0.30901940780689763,
+    "episode_index": 97
+  },
+  {
+    "steps": 61,
+    "rewards": {
+      "A": -1.1027327133753828,
+      "B": 22.861124466979433,
+      "C": 41.16097969693239,
+      "D": 35.45491976645057
+    },
+    "winner": "D",
+    "terminated": true,
+    "truncated": false,
+    "total_actions": 61,
+    "illegal_actions": 10,
+    "player_illegal_actions": {
+      "A": 8,
+      "B": 0,
+      "C": 2,
+      "D": 0
+    },
+    "phase_illegal_actions": {
+      "CHOOSE_PILE": 0,
+      "CHOOSE_CHIP": 1,
+      "CHOOSE_NEXT_PLAYER": 5,
+      "ELIMINATE_CHIP": 4
+    },
+    "eliminated_players": 3,
+    "mean_loss": 1.1805541004453386,
+    "learning_updates": 7,
+    "duration": 0.16761160000169184,
+    "epsilon": 0.30747431076786313,
+    "episode_index": 98
+  },
+  {
+    "steps": 83,
+    "rewards": {
+      "A": 14.047255132246972,
+      "B": 23.377397770748644,
+      "C": -37.2807626439937,
+      "D": 27.192811433242433
+    },
+    "winner": "D",
+    "terminated": true,
+    "truncated": false,
+    "total_actions": 83,
+    "illegal_actions": 26,
+    "player_illegal_actions": {
+      "A": 2,
+      "B": 4,
+      "C": 17,
+      "D": 3
+    },
+    "phase_illegal_actions": {
+      "CHOOSE_PILE": 0,
+      "CHOOSE_CHIP": 9,
+      "CHOOSE_NEXT_PLAYER": 5,
+      "ELIMINATE_CHIP": 12
+    },
+    "eliminated_players": 3,
+    "mean_loss": 1.197207272052765,
+    "learning_updates": 9,
+    "duration": 0.24372270000094431,
+    "epsilon": 0.3059369392140238,
+    "episode_index": 99
+  },
+  {
+    "steps": 77,
+    "rewards": {
+      "A": 13.923710392748932,
+      "B": -49.66660085195637,
+      "C": 3.4461089015413453,
+      "D": 50.061923879831326
+    },
+    "winner": "D",
+    "terminated": true,
+    "truncated": false,
+    "total_actions": 77,
+    "illegal_actions": 25,
+    "player_illegal_actions": {
+      "A": 0,
+      "B": 19,
+      "C": 4,
+      "D": 2
+    },
+    "phase_illegal_actions": {
+      "CHOOSE_PILE": 0,
+      "CHOOSE_CHIP": 2,
+      "CHOOSE_NEXT_PLAYER": 4,
+      "ELIMINATE_CHIP": 19
+    },
+    "eliminated_players": 3,
+    "mean_loss": 1.268630489706993,
+    "learning_updates": 8,
+    "duration": 0.2070268000024953,
+    "epsilon": 0.3044072545179537,
+    "episode_index": 100
+  }
+]
